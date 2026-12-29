@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VELORÉ — Eyewear</title>
+<meta name="theme-color" content="#fcfbf8"><meta name="description" content="Explore the VELORÉ collection. Turn each frame in 3D and pair your favourite finish with a lens tint.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23430a12'/%3E%3Ctext x='6' y='32' font-size='38' fill='white' font-family='serif'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<meta name="robots" content="noindex,follow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VELORÉ Eyewear — Virtual Try-On">
+<meta property="og:description" content="Explore twelve frames in 3D. Try a new look with your camera or a photo.">
+<meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/velore/v2/assets/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+<header>
+ <nav aria-label="Main"><button data-action="shop" data-val="Sunglasses">Sunglasses</button><button data-action="shop" data-val="Optical">Optical</button><button data-action="story">Our Story</button><button data-action="try">Virtual Try-On</button></nav>
+ <div class="mobile"><button data-action="menu" aria-label="Menu" data-icon="menu"></button><button data-action="search" aria-label="Search frames" data-icon="search"></button></div>
+ <a class="brand" href="#top" aria-label="Veloré home">VELORÉ</a>
+ <div class="tools"><button data-action="search" aria-label="Search" data-icon="search"></button><button data-action="saved" aria-label="Wishlist" data-icon="heart"></button><button data-action="bag" aria-label="Shopping bag"><span data-icon="bag"></span><span id="count">0</span></button></div>
+</header>
+<main id="home">
+ <section class="hero" aria-label="Campaign" aria-roledescription="carousel">
+  <div class="photos"><img class="active" fetchpriority="high" src="assets/look0.webp" alt="Soleil Noir cat-eye sunglasses in black"><img src="assets/look1.webp" alt="Arlo tortoiseshell optical frames"><img src="assets/look2.webp" alt="Éclat gold oval sunglasses"></div>
+  <div class="heroCopy">
+   <div id="headline" aria-live="polite"><p class="eyebrow"><i></i> The Signature Series</p><h1>Soleil <em>Noir</em></h1></div>
+   <div class="heroButtons"><button class="pill white" data-action="shop">Shop collection <span data-icon="arrow"></span></button><button class="explore" data-action="hero3"><span data-icon="cube"></span> Explore in 3D</button></div>
+  </div>
+  <div class="slider"><button class="ring" data-action="previous" aria-label="Previous look" data-icon="back"></button><button class="ring" data-action="next" aria-label="Next look" data-icon="arrow"></button><span id="index">01</span><span class="line"><i></i></span><span>03</span></div>
+  <button class="look" data-action="try">Virtual Try-On <span class="ring" data-icon="fit"></span></button>
+ </section>
+ <section class="collection" id="collection">
+  <div class="bar"><h2>The Collection<sup id="totalItems"></sup></h2><div class="categories" aria-label="Categories"><button data-action="cat" data-val="All" aria-pressed="true">All frames</button><button data-action="cat" data-val="Sunglasses">Sunglasses</button><button data-action="cat" data-val="Optical">Optical</button></div><button class="filterBtn" data-action="filter"><span data-icon="filter"></span><span id="filterLabel">Filters</span></button></div>
+  <div class="grid" id="grid"></div>
+ </section>
+ <section class="rotateBand" aria-label="Soleil Noir in motion">
+ <div class="copy"><p class="eyebrow"><i></i> The 360° view</p><h2>In <em>rotation.</em></h2><p>Turn Soleil Noir from every angle. Pair your frame with a lens tint of your own.</p><button class="pill" data-action="model" data-id="0">Customise in 3D <span data-icon="cube"></span></button></div>
+ <div class="turntable"><canvas id="turn" width="1060" height="580" role="img" aria-label="Soleil Noir rotating as you scroll"></canvas><span data-icon="rotate"></span></div>
+ </section>
+ <section class="story" id="story"><img loading="lazy" alt="Gold hinge set into polished black acetate" src="assets/detail.webp"><div><p class="eyebrow">Inside Veloré</p><h2>Line, light <em>& form.</em></h2><p>We start with the line across the brow. A slight lift gives Soleil Noir its sharp silhouette. A softer curve brings balance to Arlo. In every frame, the smallest details change the expression.</p><button class="explore" data-action="model" data-id="0">Discover Soleil Noir <span data-icon="arrow"></span></button></div></section>
+</main><main id="detailPage" hidden></main>
+<footer><a class="brand" href="#top">VELORÉ</a><div>Concept store &nbsp; / &nbsp; USD &nbsp; / &nbsp; Demo only</div><button data-action="top">Back to top <span data-icon="up"></span></button></footer>
+<dialog id="panel" aria-labelledby="panelTitle"></dialog>
+<div id="live" role="status" aria-live="polite"></div>
+<script src="shop.js"></script></body></html>
