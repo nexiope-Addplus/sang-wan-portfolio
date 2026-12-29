@@ -115,5 +115,17 @@ canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId))drag(e)}
 tick=()=>{if(angle>=158)direction=-1;if(angle<=22)direction=1;pose(layer,angle+2*direction)}
 draw=pose
 }
-const readyObserver=new IntersectionObserver(entries=>{if(!entries[0].isIntersecting)return;readyObserver.disconnect();draw(...[[3,0],[2],['muscle',120]][n]).then(()=>{started=true;host.dataset.ready="true";sync()})},{rootMargin:"1100px"});readyObserver.observe(host)
+let initializing=false
+function refreshWidget(){
+ const r=host.getBoundingClientRect()
+ visible=r.top<innerHeight && r.bottom>0 && r.width>0 && r.height>0
+ if(!initializing && r.top<innerHeight+1100 && r.bottom> -1100){
+   initializing=true
+   draw(...[[3,0],[2],['muscle',120]][n]).then(()=>{started=true;host.dataset.ready="true";sync()}).catch(()=>{initializing=false})
+ }
+ sync()
+}
+new IntersectionObserver(refreshWidget,{rootMargin:'1100px'}).observe(host)
+for(const event of ['load','pageshow','resize','scroll','focus'])window.addEventListener(event,refreshWidget,{passive:true})
+requestAnimationFrame(refreshWidget)
 }

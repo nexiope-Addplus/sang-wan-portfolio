@@ -19,7 +19,15 @@ function transport(host,button,label,action){
  }
  function set(on){manual=on;sync()}
  button.onclick=()=>set(!(manual??!reduce.matches))
- new IntersectionObserver(([entry])=>{seen=entry.isIntersecting;sync()},{threshold:.06}).observe(host)
+ function refreshView(){
+ const r=host.getBoundingClientRect()
+ seen=r.bottom>0 && r.top<innerHeight && r.width>0 && r.height>0
+ sync()
+}
+new IntersectionObserver(refreshView,{threshold:[0,.06]}).observe(host)
+for(const event of ['load','pageshow','scroll','resize','focus'])window.addEventListener(event,refreshView,{passive:true})
+document.addEventListener('visibilitychange',refreshView)
+requestAnimationFrame(refreshView)
  new MutationObserver(sync).observe(modal,{attributes:true,attributeFilter:['open']})
  document.addEventListener('visibilitychange',sync);reduce.addEventListener('change',sync)
  sync();return set
