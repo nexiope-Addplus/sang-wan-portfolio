@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf9f6">
+<title>STRATA — One look. Three budgets.</title>
+<meta property="og:title" content="STRATA — One look. Three budgets.">
+<meta property="og:description" content="Try an outfit photo and compare three ways to wear it. An interactive menswear concept.">
+<meta property="og:type" content="website">
+<meta name="description" content="Bring a menswear photo. Compare three ways to wear the look, from everyday essentials to investment pieces.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="upload" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+</svg>
+<header id="top"><a href="#top" class="word">STRATA</a>
+<nav><button data-how>How it works</button><a href="#finder">Compare budgets</a><a href="#looks">Lookbook</a></nav>
+<a class="pill" href="#access">Get early access <svg><use href="#ne"/></svg></a>
+<button id="menu" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<main>
+<section class="hero" aria-label="Style finder">
+<div id="visual">
+<img src="assets/look0.webp" alt="Chocolate suede jacket over an ivory T-shirt and pleated trousers" fetchpriority="high" class="active">
+<img src="assets/look1.webp" alt="Navy blazer with a sand knit polo and grey trousers">
+<img src="assets/look2.webp" alt="Washed denim jacket over a black tee and black jeans">
+<div id="pins"></div>
+</div>
+<div class="intro">
+<div class="eyebrow">Men’s style finder</div>
+<h1>One look.<br><i>Three budgets.</i></h1>
+<p>Upload a photo of an outfit you like. Find similar pieces at three different price points.</p>
+<div class="actions">
+<button class="pill" data-upload><svg><use href="#upload"/></svg>Upload a photo</button>
+<button data-try class="link">Try an example <svg><use href="#ne"/></svg></button>
+</div>
+</div>
+<div class="slider">
+<button class="round" id="prev" aria-label="Previous look"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+<button class="round" id="next" aria-label="Next look"><svg><use href="#arrow"/></svg></button>
+<div class="progress"><span id="number">01</span><b></b>03</div>
+</div>
+</section>
+<section class="block" id="finder">
+<div class="sectionHead"><div><div class="eyebrow" id="resultLabel">The breakdown</div>
+<h2 tabindex="-1" id="matches">Build the look.</h2></div>
+<div id="tiers" role="group" aria-label="Outfit budgets"></div></div>
+<div class="items">
+<div class="inspo">
+<div class="photo"><img id="ref" alt="Outfit reference"><span>Inspiration</span><button class="round" data-upload aria-label="Replace reference photo"><svg><use href="#upload"/></svg></button></div>
+<div class="cap"><strong id="edition"></strong><div id="colors"></div></div>
+<div class="refTools"><button id="refine" class="under" hidden>Refine match</button><button id="remove" class="under" hidden>Remove photo</button></div>
+</div>
+<div id="products"></div>
+</div>
+<div class="sum"><div><span class="label">Full outfit</span><strong id="total" aria-live="polite"></strong></div>
+<p id="advice"></p>
+<a class="pill" href="#access" id="choose">Choose this budget <svg><use href="#arrow"/></svg></a></div>
+<button class="link" id="overview">Compare all three outfits <svg><use href="#ne"/></svg></button><div class="fine" id="disclaimer"></div>
+</section>
+<section id="looks" class="block">
+<div class="sectionHead"><div><div class="eyebrow">Lookbook</div><h2>Pick a starting point.</h2></div>
+<button class="link" data-upload>Use your own photo <svg><use href="#upload"/></svg></button></div>
+<div id="edits"></div>
+</section>
+<section id="end">
+<div class="style"><div class="eyebrow">Coming soon</div>
+<h2>Your personal<br><i>stylist.</i></h2>
+<p>Our premium service will pair you with a stylist for one-to-one advice on fit, colour and what to wear together.</p></div>
+<div id="access"><div class="eyebrow">Early access</div>
+<h2>Get on the list.</h2>
+<p>Be first to try STRATA when we open up access.</p>
+<form id="signup">
+<label for="email" class="label">Email address</label>
+<div class="field"><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required><button type="submit" class="pill">Join waitlist <svg><use href="#arrow"/></svg></button></div>
+<span id="pref"></span>
+</form>
+<div id="success" role="status"></div>
+<p class="fine" id="notice">Local demo. No emails will be sent.</p>
+</div></section>
+</main>
+<footer><a class="word" href="#top">STRATA</a><button data-how>How it works</button><button id="privacy">Privacy</button><a href="#top">Back to top ↑</a></footer>
+<input type="file" id="file" accept="image/png,image/jpeg,image/webp,image/avif" hidden>
+<div id="drop" hidden>Drop your outfit photo here</div>
+<dialog aria-labelledby="modalName"><button class="round x" aria-label="Close"><svg><use href="#close"/></svg></button><div id="content"></div></dialog>
+</body></html>
