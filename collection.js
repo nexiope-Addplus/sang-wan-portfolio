@@ -1,0 +1,114 @@
+// The hero and inline previews share a single, user-initiated player.
+;(() => {
+ const films = {
+   velore: 'VELORÉ · Eyewear reveal',
+   lumiere: 'Lumière Paris · Restaurant concept',
+   narrated: 'Rehab OS · English narration',
+   motion: 'Rehab OS · Music edit',
+   original: 'Rehab OS · First cut',
+   fonday: 'Fonday · Mobile walkthrough',
+   rehab: 'Rehab OS · App launch',
+   thermometer: 'Smart thermometer · Six finishes',
+   grab: 'GrabnGoo · Quick Grab concept',
+   trio: 'Three brand reels',
+   'catalog-product': 'Product animation',
+   'catalog-health': 'Healthcare prototype',
+   'catalog-landing': 'Landing page',
+   'catalog-saas': 'SaaS demo'
+ }
+ const root = 'assets/collection/'
+ const screen = $('big')
+ const open = (title, content) => {
+   $('filmName').textContent = title
+   modal.classList.add('screening')
+   screen.replaceChildren(content)
+   modal.showModal()
+ }
+ modal.addEventListener('close', () => modal.classList.remove('screening'))
+ document.querySelectorAll('[data-play]').forEach(button => {
+   button.addEventListener('click', () => {
+     const id = button.dataset.play
+     const film = document.createElement('video')
+     film.controls = true
+     film.playsInline = true
+     film.src = root + id + '.mp4'
+     film.setAttribute('aria-label', films[id])
+     film.addEventListener('error', () => {
+       const link = document.createElement('a')
+       link.href = film.src
+       link.textContent = 'Open the MP4 directly ↗'
+       screen.replaceChildren(link)
+     })
+     open(films[id],film)
+     film.play().catch(() => {}) // Native controls remain available if playback is blocked.
+   })
+ })
+ document.querySelectorAll('[data-picture]').forEach(button => {
+   button.onclick = () => {
+     const pic = button.querySelector('img').cloneNode()
+     pic.loading = 'eager'
+     open(button.querySelector('strong').textContent, pic)
+   }
+ })
+
+ const scenes = [
+   ['VELORÉ','E-commerce  /  Virtual try-on','An eyewear store where you can rotate the frames in 3D and try them on in your browser.','Explore store','velore/v2/','velore','Play reel','00:15'],
+   ['Lumière','Hospitality  /  Immersive web','Step inside a Paris bistro, choose a table and explore the menu in a 3D restaurant concept.','Visit bistro','https://nexiope-addplus.github.io/lumiere-paris-demo/?v=60','lumiere','Play film','00:30'],
+   ['Rehab OS','Healthcare  /  Web application','Move a digital arm, compare shoulder angles and see how an assessment becomes an exercise plan.','Try assessment','#rehab','narrated','Play demo','01:00'],
+   ['Smart thermometer','Product design  /  WebGL','Turn the device, switch from temperature to camera mode and compare six finishes.','Open showroom','#showroom','thermometer','Play reel','00:15']
+ ]
+ const hero = $('featured'), art = [...hero.querySelector('.featureArt').children]
+ const tabs = [...hero.querySelectorAll('.featureNav button')]
+ const action = $('launch'), watch = $('spotFilm'), pause = $('motionSwitch')
+ let current = 0, active = false, visible = false, playing = !reduce.matches
+ let elapsed = 0, last = 0, frame = 0
+ const update = () => {
+   active = visible && playing && !document.hidden && !modal.open
+   pause.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow')
+   hero.classList.toggle('halted', !active)
+   hero.dataset.slide = current
+   art.forEach((node,i) => {
+     node.classList.toggle('on',i === current)
+     tabs[i].setAttribute('aria-pressed',i === current)
+     if (!node.dataset.scene) return
+     if (active && i === current) {
+       if (!node.src) node.src = node.dataset.scene
+       node.play().catch(() => {})
+     } else node.pause()
+   })
+   cancelAnimationFrame(frame)
+   if (active) { last = performance.now(); frame = requestAnimationFrame(tick) }
+ }
+ function choose(index) {
+   current = (index + tabs.length) % tabs.length
+   const [name, field, text, label, href, key, verb, length] = scenes[current]
+   $('headline').textContent = name
+   $('discipline').textContent = field
+   $('hook').textContent = text
+   action.href = href
+   action.textContent = label
+   watch.dataset.play = key
+   watch.querySelector('span').textContent = verb
+   watch.querySelector('small').textContent = length
+   elapsed = 0
+   hero.style.setProperty('--run',0)
+
+   if (!reduce.matches) hero.querySelector('.headliner').animate([{opacity:0, transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:530,easing:'ease-out'})
+   update()
+ }
+ function tick(now) {
+   elapsed += Math.max(0,now-last)
+   last = now
+   if (elapsed >= 14000) return choose(current+1)
+   hero.style.setProperty('--run',elapsed/14000)
+   frame = requestAnimationFrame(tick)
+ }
+ tabs.forEach((tab,i) => {tab.onclick = () => choose(i)})
+ $('nextSlide').onclick = () => choose(current+1)
+ $('backSlide').onclick = () => choose(current-1)
+ pause.onclick = () => {playing = !playing;update()}
+ new IntersectionObserver(([entry]) => {visible = entry.isIntersecting;update()}).observe(hero)
+ document.addEventListener('visibilitychange',update)
+ reduce.addEventListener('change',() => {playing = !reduce.matches;update()})
+ new MutationObserver(update).observe(modal,{attributes:true,attributeFilter:['open']})
+})()

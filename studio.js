@@ -64,12 +64,12 @@ function show(src){
 modal.querySelector('button.close').onclick=()=>modal.close()
 modal.onclose=()=>{modal.querySelector('video')?.pause();$('big').replaceChildren()}
 modal.onclick=e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}}
-$('playClip').onclick=()=>show($('deviceClip').querySelector('video'))
+if($('playClip'))$('playClip').onclick=()=>show($('deviceClip').querySelector('video'))
 for(const v of videos){
  const host=v.parentElement,btn=host.querySelector('.toggleFilm'),name=v.getAttribute('aria-label')
  const set=transport(host,btn,name,on=>{if(on){init(v);v.play().catch(e=>{if(e.name!=='AbortError')set(false)})}else v.pause()})
  const pop=host.querySelector('.pop');if(pop)pop.onclick=()=>show(v)
- if(v===videos[0])v.ontimeupdate=()=>{if(v.duration)document.querySelector('.line i').style.transform='scaleX('+v.currentTime/v.duration+')'}
+ if(host.classList.contains('hero'))v.ontimeupdate=()=>{if(v.duration)document.querySelector('.line i').style.transform='scaleX('+v.currentTime/v.duration+')'}
  if(host.classList.contains('roomWrap')){
  const buttons=document.querySelectorAll('.modes button')
  function mark(idx){buttons.forEach((b,k)=>b.setAttribute('aria-pressed',idx===k))}

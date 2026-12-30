@@ -1,13 +1,96 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#08090b"><title>Sang Wan Seo — Interactive design & development</title><link rel="stylesheet" href="studio.css"><meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/assets/studio/work-cover.jpg"></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#08090b"><title>Sang Wan Seo — Interactive design & development</title><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="collection.css"><link rel="preload" as="image" href="velore/v2/assets/cover.jpg"><meta name="description" content="Sang Wan Seo designs interactive websites, 3D product experiences and films. Explore a virtual eyewear fitting, a Paris bistro and healthcare software."><meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/velore/v2/assets/cover.jpg"></head>
 <body id="top">
 <header><div class="nav">
-<a href="#top" class="logo"><i></i>Sang Wan Seo</a><div class="links"><a href="#projects">Work</a><a href="#films">Films</a><a href="#about">About</a></div><button id="indexButton" aria-controls="menu" aria-expanded="false">Project index <span class="plus"></span></button>
-</div><div id="menu" hidden><a href="#showroom">Smart thermometer</a><a href="#space">Hospital room simulator</a><a href="#ear">Eardrum in 3D</a><a href="#rehab">Rehab OS</a><a href="#website">Fonday website</a><a href="#skin">Fonday Skin Check</a><a href="#brand">Fonday Brand</a><a href="#esthetic">Fonday Esthetic</a></div></header>
-<section class="hero"><video loop muted playsinline preload="auto" poster="assets/studio/device.jpg" data-file="assets/studio/device.mp4" aria-label="A smart thermometer switching between two modes"></video><div class="shade"></div>
-<div class="heroText"><span class="micro"><i></i>Interactive design &amp; development</span><h1>Smart<br><em>Thermometer</em><span>.</span></h1><p>One twist switches from temperature to camera mode. Explore the device in a 360° showroom.</p><div class="actions"><a href="#showroom">Open showroom <span>↘</span></a><button id="playClip"><i></i>Play film <small>00:12</small></button></div></div>
-<div class="heroStatus"><div class="line"><i></i></div><span>3D PRODUCT FILM</span><button class="toggleFilm"></button></div></section>
-<div class="strip" id="projects"><a href="#showroom"><span class="thumb"><img src="assets/studio/device.jpg" alt=""></span><span><small>Product design</small>Smart thermometer</span><b>↘</b></a><a href="#space"><span class="thumb"><img src="assets/studio/room.jpg" alt=""></span><span><small>Spatial simulation</small>Hospital simulator</span><b>↘</b></a><a href="#rehab"><span class="thumb"><img src="assets/rehab.jpg" alt=""></span><span><small>Web application</small>Rehab OS</span><b>↘</b></a><a href="#website"><span class="thumb"><img src="assets/fd/s5.webp" alt=""></span><span><small>Beauty commerce</small>Fonday</span><b>↘</b></a></div>
+<a href="#top" class="logo"><i></i>Sang Wan Seo</a><div class="links"><a href="#projects">Work</a><a href="#films">Films</a><a href="#stills">Stills</a><a href="#about">About</a></div><button id="indexButton" aria-controls="menu" aria-expanded="false">Project index <span class="plus"></span></button>
+</div><div id="menu" hidden><a href="#velore">VELORÉ Eyewear</a><a href="#lumiere">Lumière Paris</a><a href="#films">Brand reels</a><a href="#grab-reel">GrabnGoo</a><a href="#walkthroughs">Product walkthroughs</a><a href="#stills">Product stills</a><a href="#showroom">Smart thermometer</a><a href="#space">Hospital room simulator</a><a href="#ear">Eardrum in 3D</a><a href="#rehab">Rehab OS</a><a href="#website">Fonday website</a><a href="#skin">Fonday Skin Check</a><a href="#brand">Fonday Brand</a><a href="#esthetic">Fonday Esthetic</a></div></header>
+<section class="feature" aria-label="Featured projects" aria-roledescription="carousel" id="featured">
+  <div class="featureArt" aria-hidden="true">
+    <img class="on" src="velore/v2/assets/cover.jpg" fetchpriority="high" alt="">
+    <video muted loop playsinline preload="none" poster="assets/collection/street.webp" data-scene="assets/collection/entry.mp4"></video>
+    <video muted loop playsinline preload="none" poster="assets/rehab.jpg" data-scene="assets/rehab.mp4"></video>
+    <video muted loop playsinline preload="none" poster="assets/studio/device.jpg" data-scene="assets/studio/device.mp4"></video>
+  </div>
+  <div class="wrap headliner">
+    <div class="eyebrow"><i></i><span id="discipline">E-commerce &nbsp; / &nbsp; Virtual try-on</span></div>
+    <h1 id="headline">VELORÉ</h1>
+    <p id="hook">An eyewear store where you can rotate the frames in 3D and try them on in your browser.</p>
+    <div class="headActions"><a id="launch" href="velore/v2/">Explore store</a><button id="spotFilm" data-play="velore"><i></i><span>Play reel</span><small>00:15</small></button></div>
+  </div>
+  <div class="wrap featureBar">
+    <div class="featureNav" role="group" aria-label="Choose featured project">
+      <button aria-pressed="true"><small>01</small>VELORÉ</button>
+      <button aria-pressed="false"><small>02</small>Lumière</button>
+      <button aria-pressed="false"><small>03</small>Rehab OS</button>
+      <button aria-pressed="false"><small>04</small>Thermometer</button>
+    </div>
+    <div class="featureControls"><button id="backSlide" aria-label="Previous project">←</button><button id="motionSwitch" aria-label="Pause slideshow"></button><button id="nextSlide" aria-label="Next project">→</button></div>
+  </div>
+</section>
 <main>
+<section class="collection wrap" id="projects">
+  <div class="collectionHead"><h2>Interactive sites</h2><span class="byline">Design &amp; development <b> / </b> WebGL</span></div>
+  <div class="duet">
+    <article id="lumiere">
+      <div class="scene"><video muted playsinline loop preload="none" poster="assets/collection/dusk.jpg" data-file="assets/collection/lumiere-loop.mp4" aria-label="Lumière bistro tour"></video><button class="viewFilm" data-play="lumiere" aria-label="Play Lumière restaurant film"><span>00:30</span></button><button class="toggleFilm"></button></div>
+      <h3>Lumière Paris</h3>
+      <p>I designed a walk from a Paris street to a window table. Look around in 360°, browse the menu and try a simulated reservation at this fictional bistro.</p>
+      <div class="paths"><a href="https://nexiope-addplus.github.io/lumiere-paris-demo/?v=60" target="_blank" rel="noopener">Visit the bistro ↗</a><a href="https://nexiope-addplus.github.io/lumiere-paris-demo/?v=60#visite" target="_blank" rel="noopener">Enter the 3D tour ↗</a></div>
+    </article>
+    <article id="velore">
+      <a class="scene optical" href="velore/v2/" aria-label="Explore VELORÉ Edition II"><img src="velore/v2/assets/sun.webp" loading="lazy" alt="Models wearing three VELORÉ sunglass frames"><span class="visit">↗</span></a>
+      <h3>VELORÉ Eyewear</h3>
+      <p>I built two editions of this concept store. The second adds 12 frames, a virtual fitting room with on-device tracking and a simulated checkout.</p>
+      <div class="paths"><a href="velore/v2/">Edition II ↗</a><a href="velore/v2/#try-on">Virtual try-on ↗</a><a href="velore/">Original store ↗</a></div>
+    </article>
+  </div>
+</section>
+<section class="collection wrap" id="films">
+  <div class="collectionHead"><h2>Short films</h2><button class="textPlay" data-play="trio">Play three brand reels <small>00:45</small></button></div>
+  <div class="shorts">
+    <article id="velore-reel">
+      <div class="scene"><video muted loop playsinline preload="none" poster="assets/collection/velore.jpg" data-file="assets/collection/velore-loop.mp4" aria-label="VELORÉ preview"></video><button class="viewFilm" data-play="velore" aria-label="Play VELORÉ with sound"><span>00:15</span></button><button class="toggleFilm"></button></div>
+      <h3>VELORÉ</h3><p>Eyewear reveal</p>
+    </article>
+    <article id="rehab-reel">
+      <div class="scene"><video muted loop playsinline preload="none" poster="assets/collection/rehab.jpg" data-file="assets/collection/rehab-loop.mp4" aria-label="Rehab OS preview"></video><button class="viewFilm" data-play="rehab" aria-label="Play Rehab OS with sound"><span>00:15</span></button><button class="toggleFilm"></button></div>
+      <h3>Rehab OS</h3><p>App launch</p>
+    </article>
+    <article id="thermometer-reel">
+      <div class="scene"><video muted loop playsinline preload="none" poster="assets/collection/thermometer.jpg" data-file="assets/collection/thermometer-loop.mp4" aria-label="Smart thermometer preview"></video><button class="viewFilm" data-play="thermometer" aria-label="Play Smart thermometer with sound"><span>00:15</span></button><button class="toggleFilm"></button></div>
+      <h3>Smart thermometer</h3><p>Six finishes</p>
+    </article>
+    <article id="grab-reel">
+      <div class="scene"><video muted loop playsinline preload="none" poster="assets/collection/grab.jpg" data-file="assets/collection/grab-loop.mp4" aria-label="GrabnGoo preview"></video><button class="viewFilm" data-play="grab" aria-label="Play GrabnGoo with sound"><span>00:10</span></button><button class="toggleFilm"></button></div>
+      <h3>GrabnGoo</h3><p>Quick Grab · Watermarked concept</p>
+    </article>
+  </div>
+</section>
+<section class="collection wrap" id="walkthroughs">
+  <div class="collectionHead"><h2>Product walkthroughs</h2><span class="byline">Interface animation <b> / </b> Editing</span></div>
+  <div class="duet">
+    <article id="rehab-film">
+      <div class="scene"><video muted loop playsinline preload="none" poster="assets/collection/narrated.jpg" data-file="assets/collection/narrated-loop.mp4" aria-label="Shoulder assessment demo"></video><button class="viewFilm" data-play="narrated" aria-label="Watch Rehab OS with English narration"><span>01:00</span></button><button class="toggleFilm"></button></div>
+      <h3>Rehab OS</h3>
+      <p>Follow a simulated shoulder assessment, compare visits and assign an exercise. The guided version includes English voiceover and captions.</p>
+      <div class="paths"><button data-play="narrated">English narration</button><button data-play="motion">Music edit</button><button data-play="original">First cut</button><a href="#rehab">Try the app ↓</a></div>
+    </article>
+    <article id="fonday-film">
+      <div class="scene"><video muted loop playsinline preload="none" poster="assets/collection/fonday.jpg" data-file="assets/collection/fonday-loop.mp4" aria-label="Fonday mobile demo"></video><button class="viewFilm" data-play="fonday" aria-label="Watch Fonday mobile demo"><span>00:20</span></button><button class="toggleFilm"></button></div>
+      <h3>Fonday Skin Check</h3>
+      <p>A silent mobile demo of the path from a skin check to product recommendations. I designed the flow and edited the walkthrough.</p>
+      <div class="paths"><button data-play="fonday">Mobile demo</button><a href="#skin">Explore the shopping flow ↓</a></div>
+    </article>
+  </div>
+  <details class="catalog"><summary>More project clips</summary><div class="paths"><button data-play="catalog-product">Product animation</button><button data-play="catalog-health">Healthcare prototype</button><button data-play="catalog-landing">Landing page</button><button data-play="catalog-saas">SaaS demo</button></div></details>
+</section>
+<section class="collection wrap" id="stills">
+  <div class="collectionHead"><h2>Product stills</h2><span class="byline">Art direction <b> / </b> 3D rendering</span></div>
+  <div class="stills">
+    <button data-picture><span><img src="velore/v2/assets/detail.webp" loading="lazy" alt="Black acetate frames with a polished gold hinge"></span><strong>VELORÉ</strong><small>AI-assisted detail study</small></button>
+    <button data-picture><span><img src="assets/collection/art.jpg" loading="lazy" alt="Eyewear, Rehab OS and a thermometer in three different lighting setups"></span><strong>Three brand palettes</strong><small>CG lighting and typography</small></button>
+    <button data-picture><span><img src="assets/collection/device.jpg" loading="lazy" alt="Two modes of the smart thermometer in the 3D showroom"></span><strong>Smart thermometer</strong><small>3D showroom study</small></button>
+  </div>
+</section>
 <section id="space" class="section sectionRoom"><div class="wrap">
 <div class="heading"><div><div class="micro"><span class="no"></span>Interactive space  /  Three.js</div><h2>Hospital room simulator</h2></div><div><p>I built a room simulator for comparing layouts, equipment placement and simulated airflow. Switch between a bedside view and an overhead plan.</p></div></div>
 <div class="spaceBar"><span class="liveLabel">Interactive tour</span><div class="modes" role="group" aria-label="Room camera"><button aria-pressed="true" data-time="-1">Auto tour</button><button data-time="0.48">Interior</button><button data-time="3.1">Floor plan</button><button data-time="5.4">Rotated view</button></div></div>
@@ -17,7 +100,7 @@
 <div class="heading"><div><div class="micro"><span class="no"></span>Product showroom  /  WebGL</div><h2>Smart thermometer</h2></div><div><p>The manufacturer supplied images and design files. I built the model, showroom and films. Drag the device below and compare all six finishes.</p><a class="more" href="showroom.html">View case study <span>↗</span></a></div></div>
 <div class="emb"><div data-widget="showroom" role="region" aria-label="Rotate the smart thermometer"></div></div>
 <div class="caption"><span>360° preview · 72 rendered angles per finish</span><span>Drag to rotate</span></div>
-<div class="filmHeader" id="films"><h2>Inside the device<span>.</span></h2><p>Three views of the same product, from the moving head to the interface on a phone.</p></div>
+<div class="filmHeader" id="device-films"><h2>Inside the device<span>.</span></h2><p>Three views of the same product, from the moving head to the interface on a phone.</p></div>
 <div class="duo"><figure class="film"><div class="reel" ><video loop muted playsinline preload="none" aria-label="Switching modes" data-file="assets/showroom/head.mp4" poster="assets/showroom/head.jpg"></video><button class="pop" aria-label="Enlarge Switching modes">↗</button><button class="toggleFilm"></button></div><figcaption><h3>Switching modes</h3>Original WebGL showroom · 6 s</figcaption></figure><figure class="film"><div class="reel" id="deviceClip"><video loop muted playsinline preload="none" aria-label="Product film" data-file="assets/showroom/clip.mp4" poster="assets/showroom/turn.jpg"></video><button class="pop" aria-label="Enlarge Product film">↗</button><button class="toggleFilm"></button></div><figcaption><h3>Product film</h3>Close-up animation · 12 s</figcaption></figure></div>
 <div class="earFeature" id="ear"><div><div class="micro"><i></i>Interface animation</div><h2>Eardrum <em>in 3D.</em></h2><p>I turned a teaching image into a moving field of points to illustrate an AI interface. The animation makes no clinical prediction.</p></div>
 <figure class="film"><div class="reel" ><video loop muted playsinline preload="none" aria-label="AI feature preview" data-file="assets/showroom/ear.mp4" poster="assets/showroom/earcover.jpg"></video><button class="pop" aria-label="Enlarge AI feature preview">↗</button><button class="toggleFilm"></button></div><figcaption><h3>AI feature preview</h3>Photo by B. Welleschik, <a href="https://commons.wikimedia.org/wiki/File:Otitis_media_incipient.jpg">Otitis media incipient</a>. Cropped, resized and adapted in 3D under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</figcaption></figure></div>
@@ -45,5 +128,5 @@
 <div class="heading"><div><div class="micro"><span class="no"></span>Studio software  /  Consultation</div><h2>Fonday Esthetic</h2></div><div><p>I built a consultation workflow that keeps prior answers beside current choices. Select a concern or a preference to update the visit notes.</p></div></div>
 <div class="detail"><figure class="viewHolder" id="studioApp"></figure></div></div></section>
 </main>
-<footer id="about"><div class="wrap"><div class="micro"><i></i>About the developer</div><h2>Sang Wan <em>Seo.</em></h2><p>I design and develop interactive websites, web apps and product films for healthcare and beauty teams. My work spans interface design, 3D visualization and front-end engineering.</p><div class="end"><span>South Korea &nbsp; / &nbsp; Design &amp; development</span><a href="#top">Back to top ↑</a></div></div></footer>
-<dialog id="viewer" aria-label="Expanded film"><div class="dialogNav"><strong id="filmName"></strong><button class="close" aria-label="Close film">×</button></div><div id="big"></div><div class="filmCtl"><button id="filmPlay">Pause</button><input aria-label="Film position" id="seek" type="range" min="0" max="1000" value="0"><span id="duration"></span></div></dialog><script src="cases.js"></script><script src="widgets.js?v=2"></script><script src="studio.js?v=2"></script></body></html>
+<footer id="about"><div class="wrap"><div class="micro"><i></i>About the developer</div><h2>Sang Wan <em>Seo.</em></h2><p>I design and develop interactive websites, web apps and product films for healthcare, beauty, hospitality and retail teams. My work spans interface design, 3D visualization and front-end engineering.</p><div class="end"><span>South Korea &nbsp; / &nbsp; Design &amp; development</span><a href="#top">Back to top ↑</a></div></div></footer>
+<dialog id="viewer" aria-labelledby="filmName"><div class="dialogNav"><strong id="filmName"></strong><button class="close" aria-label="Close film">×</button></div><div id="big"></div><div class="filmCtl"><button id="filmPlay">Pause</button><input aria-label="Film position" id="seek" type="range" min="0" max="1000" value="0"><span id="duration"></span></div></dialog><script src="cases.js"></script><script src="widgets.js?v=2"></script><script src="studio.js?v=3"></script><script src="collection.js"></script></body></html>
