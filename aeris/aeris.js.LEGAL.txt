@@ -1,0 +1,106 @@
+Bundled license information:
+
+gsap/gsap-core.js:
+  /*!
+   * GSAP 3.15.1
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/CSSPlugin.js:
+  /*!
+   * CSSPlugin 3.15.1
+   * https://gsap.com
+   *
+   * Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/Observer.js:
+  /*!
+   * Observer 3.15.1
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+gsap/ScrollTrigger.js:
+  /*!
+   * ScrollTrigger 3.15.1
+   * https://gsap.com
+   *
+   * @license Copyright 2008-2026, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license
+   * @author: Jack Doyle, jack@greensock.com
+  */
+
+three/build/three.core.js:
+three/build/three.module.js:
+  /**
+   * @license
+   * Copyright 2010-2026 Three.js Authors
+   * SPDX-License-Identifier: MIT
+   */
+
+lucide/dist/esm/icons/arrow-down.js:
+lucide/dist/esm/icons/arrow-left.js:
+lucide/dist/esm/icons/arrow-right.js:
+lucide/dist/esm/icons/arrow-up-right.js:
+lucide/dist/esm/icons/arrow-up.js:
+lucide/dist/esm/icons/bot.js:
+lucide/dist/esm/icons/calendar.js:
+lucide/dist/esm/icons/chart-no-axes-combined.js:
+lucide/dist/esm/icons/check-check.js:
+lucide/dist/esm/icons/check.js:
+lucide/dist/esm/icons/chevron-down.js:
+lucide/dist/esm/icons/chevron-right.js:
+lucide/dist/esm/icons/circle-check.js:
+lucide/dist/esm/icons/clipboard-list.js:
+lucide/dist/esm/icons/clock-3.js:
+lucide/dist/esm/icons/cloud-upload.js:
+lucide/dist/esm/icons/copy.js:
+lucide/dist/esm/icons/download.js:
+lucide/dist/esm/icons/ellipsis.js:
+lucide/dist/esm/icons/file-check-corner.js:
+lucide/dist/esm/icons/file-search.js:
+lucide/dist/esm/icons/file-text.js:
+lucide/dist/esm/icons/file-up.js:
+lucide/dist/esm/icons/file.js:
+lucide/dist/esm/icons/flag.js:
+lucide/dist/esm/icons/folder-open.js:
+lucide/dist/esm/icons/inbox.js:
+lucide/dist/esm/icons/layers.js:
+lucide/dist/esm/icons/layout-dashboard.js:
+lucide/dist/esm/icons/mail.js:
+lucide/dist/esm/icons/maximize-2.js:
+lucide/dist/esm/icons/menu.js:
+lucide/dist/esm/icons/messages-square.js:
+lucide/dist/esm/icons/paperclip.js:
+lucide/dist/esm/icons/pause.js:
+lucide/dist/esm/icons/pencil.js:
+lucide/dist/esm/icons/play.js:
+lucide/dist/esm/icons/plus.js:
+lucide/dist/esm/icons/refresh-cw.js:
+lucide/dist/esm/icons/rotate-ccw.js:
+lucide/dist/esm/icons/send.js:
+lucide/dist/esm/icons/sliders-horizontal.js:
+lucide/dist/esm/icons/sparkles.js:
+lucide/dist/esm/icons/trash-2.js:
+lucide/dist/esm/icons/upload.js:
+lucide/dist/esm/icons/user-round.js:
+lucide/dist/esm/icons/users.js:
+lucide/dist/esm/icons/workflow.js:
+lucide/dist/esm/icons/x.js:
+lucide/dist/esm/lucide.js:
+  /**
+   * @license lucide v0.577.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
