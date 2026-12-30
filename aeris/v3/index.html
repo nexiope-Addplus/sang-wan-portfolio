@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#040616"><title>Aeris AI — From notes to action</title><meta name="description" content="Follow a launch brief from meeting notes to editable tasks. Try your own text or PDF in the interactive Aeris workspace."><meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/aeris/v3/assets/cover.jpg"><link rel="icon" href="assets/mark.svg"><link rel="preload" as="font" href="assets/dm-sans.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="assets/editorial.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="aeris.css"></head>
+<body>
+<header><div class="bound"><a class="logo" href="#home"><img src="assets/mark.svg" alt="">Aeris<span>AI</span></a><div id="nav"><a href="#product">Product</a><a href="#cases">Use cases</a><a href="#faq">FAQ</a></div><div class="row"><button id="theme" aria-label="Switch theme"><i i="Sun"></i></button><a class="open glass" href="#workspace">Open workspace<i i="ArrowUpRight"></i></a><button id="burger" aria-label="Menu" aria-expanded="false"><i i="Menu"></i></button></div></div></header>
+<main id="home"><div id="track"><div id="frame">
+<div id="sky"></div><div id="space"><canvas aria-hidden="true"></canvas></div>
+<div id="hero" class="bound"><div><p class="kicker"><b></b>Task management for teams</p><h1>From notes<br><em>to action.</em></h1><p class="lead">Aeris turns meeting notes, emails, and PDFs<br class="wide"> into tasks with owners and deadlines.</p><div class="cta"><button class="primary" data-do="import">Try your notes<i i="ArrowRight"></i></button><button data-do="play" class="watch"><i i="Play"></i>Watch demo</button></div></div></div>
+<button id="flip" aria-label="Preview the next task" title="Preview next task"></button><button id="readout" aria-label="Next task" tabindex="-1"></button>
+<div id="extract"><div class="kicker"><b></b>02 / Extraction</div><h2>Catch every <em>detail.</em></h2><p class="sub">See who’s doing what, and when it’s due.</p><div id="fields"></div></div>
+<svg id="traces" aria-hidden="true"></svg>
+<div id="organize"><div class="kicker"><b></b>03 / Assembly</div><h2>Meet your <em>action plan.</em></h2><p class="sub" id="planText"></p></div>
+<div id="floaters"></div>
+<section id="board" class="glass" aria-label="Workspace">
+<div class="toolbar"><strong><i i="LayoutDashboard"></i>Workspace</strong><span class="privacy">Local demo</span><span class="push"></span><button data-do="replay" class="soft"><i i="RotateCcw"></i>Replay</button><button data-do="export" class="soft"><i i="Download"></i>Export</button></div>
+<div class="mobiletabs"><button data-do="input">Source</button><button data-do="tasks">Tasks</button></div>
+<div class="split"><div class="source"><div class="line"><strong><i i="FileText"></i>Source notes</strong><button data-do="import"><i i="Upload"></i>Import</button></div><label for="sourceText" id="docName"></label><textarea id="sourceText" maxlength="60000" aria-label="Source notes" spellcheck="false"></textarea><div class="line small"><span id="live" role="status"></span><button data-do="undo" hidden>Undo edit</button></div></div>
+<div class="tasks"><div class="line"><strong>Action items <span id="total"></span></strong><button class="pill" data-do="new"><i i="Plus"></i>Add task</button></div><div id="filter"><button data-show="All">All</button><button data-show="Open">Open</button><button data-show="Done">Done</button></div><div id="list" ></div><div class="line small"><span id="complete"></span><button data-do="copy"><i i="Copy"></i>Copy update</button></div></div></div></section>
+<div id="transport" class="bound"><div class="rail"><button id="play" data-do="play" aria-label="Play demo"><i i="Play"></i></button><div id="chapters"></div></div><button class="scroll" id="next" data-do="next">Scroll to explore<i i="ArrowDown"></i></button></div>
+</div></div>
+<section id="cases" class="lower bound"><div class="kicker"><b></b>Use cases</div><h2>Start with <em>your day.</em></h2><div class="presets"></div></section>
+<section id="faq" class="lower bound"><h2>Questions</h2><div id="answers"></div></section>
+<footer class="bound"><a class="logo" href="#home"><img src="assets/mark.svg" alt="">Aeris<span>AI</span></a><small>Interactive concept by Sang Wan Seo</small><a href="#home">Back to top<i i="ArrowUp"></i></a></footer></main>
+<dialog id="modal" class="glass" data-lenis-prevent></dialog><div id="notice" class="glass" role="status" hidden></div>
+<script type="module" src="studio.js"></script></body></html>
