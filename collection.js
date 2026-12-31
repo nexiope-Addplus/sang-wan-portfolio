@@ -1,6 +1,11 @@
 // The hero and inline previews share a single, user-initiated player.
 ;(() => {
+ const paths={parcel:'parcel/v2/media/parcel.mp4',orma15:'orma/media/orma15.mp4',orma30:'orma/media/orma30.mp4',serum15:'lumiere/assets/Lumiere-Paris-15s.mp4',serum30:'lumiere/assets/Lumiere-Paris-30s.mp4'}
  const films = {
+   parcel:'Parcel · Brand film','parcel-demo':'Parcel · Live engraving',
+   orma15:'ORMA · Short cut',orma30:'ORMA · Furniture collection',
+   serum15:'Lumière Paris · Serum short',serum30:'Lumière Paris · Skincare film',
+   'rehab-cinema':'Rehab OS · Every degree matters','rehab-short':'Rehab OS · Short cut',
    velore: 'VELORÉ · Eyewear reveal',
    lumiere: 'Lumière Paris · Restaurant concept',
    narrated: 'Rehab OS · English narration',
@@ -31,7 +36,7 @@
      const film = document.createElement('video')
      film.controls = true
      film.playsInline = true
-     film.src = root + id + '.mp4'
+     film.src = paths[id] || root + id + '.mp4'
      film.setAttribute('aria-label', films[id])
      film.addEventListener('error', () => {
        const link = document.createElement('a')
@@ -53,7 +58,8 @@
 
  const scenes = [
    ['VELORÉ','E-commerce  /  Virtual try-on','An eyewear store where you can rotate the frames in 3D and try them on in your browser.','Explore store','velore/v2/','velore','Play reel','00:15'],
-   ['Lumière','Hospitality  /  Immersive web','Step inside a Paris bistro, choose a table and explore the menu in a 3D restaurant concept.','Visit bistro','https://nexiope-addplus.github.io/lumiere-paris-demo/?v=60','lumiere','Play film','00:30'],
+   ['Parcel','Personalised gifts  /  Three.js','See your name pressed into leather. Try a logo in gold foil and rotate the piece to catch the light.','Open studio','parcel/v2/?view=3d','parcel-demo','Play demo','00:30'],
+   ['Lumière','Hospitality  /  Immersive web','Step inside a Paris bistro, choose a table and explore the menu in a 3D restaurant concept.','Visit bistro','https://nexiope-addplus.github.io/lumiere-paris-demo/edition/?lang=en','lumiere','Play film','00:30'],
    ['Rehab OS','Healthcare  /  Web application','Move a digital arm, compare shoulder angles and see how an assessment becomes an exercise plan.','Try assessment','#rehab','narrated','Play demo','01:00'],
    ['Smart thermometer','Product design  /  WebGL','Turn the device, switch from temperature to camera mode and compare six finishes.','Open showroom','#showroom','thermometer','Play reel','00:15']
  ]
