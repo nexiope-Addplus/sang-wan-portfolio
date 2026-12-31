@@ -1,0 +1,26 @@
+#settings{display:flex;gap:2px;align-items:center;position:absolute;top:22px;left:50%;transform:translateX(-50%);border:1px solid #ffffff8c;background:#f9f7f0df;padding:4px;border-radius:50px;box-shadow:0 5px 24px #37221216;backdrop-filter:blur(15px);z-index:3}
+#settings button,#detail{border-radius:36px;white-space:nowrap;font-size:13px;letter-spacing:.015em;min-height:34px;padding:0 17px;color:#352517}
+#settings button[aria-pressed=true]{background:#352c24;color:white}
+#settings button:hover:not([aria-pressed=true]){background:#ffffff80}
+#detail{position:absolute;right:22px;bottom:42px;background:#faf8f0e6;display:flex;align-items:center;gap:9px;min-height:42px;z-index:3}
+#detail svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6}
+#scene:not([data-mode=studio]) #hint{color:white;text-shadow:0 1px 6px #281507,0 0 14px #3f2504}
+#view{display:block;touch-action:none}
+#hint{pointer-events:none}
+#scene[data-mode=evening]{background:#463b34}
+#loading{background:#f5f2eb;border-radius:24px;padding:8px 14px;top:47%;height:fit-content}
+#controls .tone{background-position:center}
+#attribution{font-size:12px;text-decoration:underline;display:inline-block;margin:0 0 35px 5vw}
+@media(max-width:1060px){#settings button{padding:0 10px;font-size:12px}#detail{padding:0 12px;font-size:12px;right:14px}#ar{padding-inline:16px}}
+@media(max-width:740px){#settings{top:12px;left:45%;padding:3px}#settings button{font-size:11px;min-height:29px;padding:0 9px}#detail{bottom:12px;min-height:37px;padding-inline:11px}#detail span{display:none}#scene .circle{width:34px;height:34px}#hint{display:none}}
+@media(max-width:379px){#settings button{font-size:10px;padding-inline:6px}.viewerTop{gap:4px}#settings{left:44%}}
+#scene[data-mode=studio] #hint{color:#302a24;background:#fffefaac;padding:6px 12px;border-radius:30px}
+@media(min-width:741px) and (max-width:890px){#scene .circle{width:32px;height:32px}.viewerTop{gap:4px;right:10px}.exit{left:10px}#settings{left:44%;top:20px}#settings button{padding-inline:6px;min-height:28px;font-size:10px}#detail span{display:none}}
+
+.picture img.living{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .45s,transform .7s}
+.picture:is(:focus-visible,:hover) img.living{opacity:1;transform:scale(1)}
+.picture small{background:#faf7f0dd;border-radius:25px;padding:5px 8px}
+.macro img{width:100%}
+@media(hover:none){.picture img.living{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.picture img.living{transition:none}}
+

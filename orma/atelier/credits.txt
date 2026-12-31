@@ -1,0 +1,19 @@
+ORMA   /   Atelier edition
+An interactive furniture study. All ordering is simulated.
+Furniture geometry and interior composition created for ORMA.
+Room backgrounds rendered with Blender Cycles. Live products rendered with Three.js.
+
+NVIDIA SimReady Assets © NVIDIA Corporation
+https://huggingface.co/datasets/nvidia/simready-assets
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+decor_plant_dried_vase_a01 and decor_vase_b01
+Adapted scale, placement, botanical assembly, shading and lighting in the two room renders. No endorsement implied.
+
+Quixel Megascans via Fab
+Leather xjghdgl • Plain wool umonab2dy • Oak foliage reuks2
+Herringbone parquet uejnbefv • Ziarat white marble tgzkdehv
+Colour graded, remapped and combined for the ORMA finishes and interior.
+American walnut veneer from Poly Haven, CC0
+https://polyhaven.com/a/american_walnut_veneer
+
