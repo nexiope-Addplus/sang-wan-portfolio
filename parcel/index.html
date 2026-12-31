@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf9f6"><title>Parcel — Personalised gifts in 3D</title><meta name="description" content="Design a leather cardholder, tumbler or notebook with initials and artwork in the Parcel 3D gift studio."><meta property="og:title" content="Parcel — The 3D Gift Studio"><meta property="og:description" content="Choose a gift and see your initials or logo take shape in real time."><meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/parcel/media/3.jpg"><link rel="icon" href="parcel.svg"><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
+<body>
+<header><a href="#studio" class="brand"><img src="parcel.svg" alt="">Parcel</a>
+<nav><a href="#studio">Design studio</a><a href="#collection">Collection</a><a href="#films">Films <i data-icon="play"></i></a></nav>
+<div class="actions"><button id="help" aria-label="Help" title="Help"><i data-icon="help"></i></button><button id="bag"><i data-icon="bag"></i> Bag <span>0</span></button></div></header>
+<main><section id="stage" aria-label="Live 3D preview"><div id="viewer"><div id="shadow"></div><img id="backup" src="media/0.webp" alt="Example of finished gift"><canvas id="model" tabindex="0" aria-label="Rotate your design by dragging. Press Enter to toggle automatic rotation."></canvas></div>
+<div id="rail"></div><button id="expand" title="Expand preview" aria-label="Expand preview"><i data-icon="expand"></i></button>
+<div class="tools"><div class="hint"><i data-icon="move"></i>Drag to rotate</div><div class="capsule">
+<button id="less" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button><button id="more" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button><b></b>
+<button id="spin" title="Auto-rotate" aria-label="Auto-rotate"><i data-icon="orbit"></i></button><button id="reset" title="Reset angle" aria-label="Reset angle"><i data-icon="reset"></i></button><b></b><button id="save" title="Save preview" aria-label="Save preview"><i data-icon="download"></i></button></div></div>
+</section>
+<aside><div class="inside"><div class="eyebrow"><span></span> PERSONALISE YOUR GIFT</div><div class="row title"><h1>Cardholder</h1><strong id="price"></strong></div><p id="desc"></p>
+<section class="finish"><div class="row"><h2>Colour <em id="color"></em></h2></div><div id="colors"></div></section>
+<div class="row engraving"><h2>Engraving</h2><span>Included</span></div>
+<div class="tabs"><button id="type"><i data-icon="type"></i>Text</button><button id="art"><i data-icon="image"></i>Logo</button></div>
+<div id="textBlock"><label class="input"><input aria-label="Engraving text" autocomplete="off" spellcheck="false" id="text" maxlength="18" placeholder="Your initials or name"><small id="count"></small></label>
+<div id="fonts"></div></div>
+<div id="logoBlock" hidden><label id="drop"><input type="file" accept="image/jpeg,image/png,image/webp" id="file" hidden><i data-icon="upload"></i><b>Upload your logo</b><small>PNG, JPG or WebP · up to 5 MB</small></label><div class="row"><button id="example">Try sample logo</button><button id="clear">Remove</button></div></div>
+<div class="row foil"><h2>Imprint</h2><div id="inks"></div></div>
+<details><summary><i data-icon="sliders"></i> Size & position <i data-icon="chevron"></i></summary><div id="sliders"></div></details>
+<label class="wrap"><i data-icon="gift"></i><span>Gift wrapping</span><em>+$8</em><input id="wrap" type="checkbox"></label>
+<div class="buy"><button class="primary" id="add"><span>Add to bag</span><span id="total"></span><i data-icon="arrow"></i></button></div>
+</div></aside></main>
+<dialog><div class="row"><h2 id="heading"></h2><button id="close" aria-label="Close"><i data-icon="close"></i></button></div><div id="content"></div></dialog><output hidden></output></body></html>

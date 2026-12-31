@@ -1,0 +1,38 @@
+Bundled license information:
+
+three/build/three.core.js:
+three/build/three.module.js:
+  /**
+   * @license
+   * Copyright 2010-2026 Three.js Authors
+   * SPDX-License-Identifier: MIT
+   */
+
+lucide/dist/esm/icons/arrow-right.js:
+lucide/dist/esm/icons/chevron-down.js:
+lucide/dist/esm/icons/circle-question-mark.js:
+lucide/dist/esm/icons/download.js:
+lucide/dist/esm/icons/gift.js:
+lucide/dist/esm/icons/image.js:
+lucide/dist/esm/icons/maximize-2.js:
+lucide/dist/esm/icons/minimize-2.js:
+lucide/dist/esm/icons/minus.js:
+lucide/dist/esm/icons/move-3d.js:
+lucide/dist/esm/icons/pause.js:
+lucide/dist/esm/icons/play.js:
+lucide/dist/esm/icons/plus.js:
+lucide/dist/esm/icons/rotate-3d.js:
+lucide/dist/esm/icons/rotate-ccw.js:
+lucide/dist/esm/icons/shopping-bag.js:
+lucide/dist/esm/icons/sliders-horizontal.js:
+lucide/dist/esm/icons/trash-2.js:
+lucide/dist/esm/icons/type.js:
+lucide/dist/esm/icons/upload.js:
+lucide/dist/esm/icons/x.js:
+lucide/dist/esm/lucide.js:
+  /**
+   * @license lucide v0.577.0 - ISC
+   *
+   * This source code is licensed under the ISC license.
+   * See the LICENSE file in the root directory of this source tree.
+   */
