@@ -145,4 +145,17 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 @media(max-width:900px){.buy{position:static}#stage:not(.full) #photograph #backup{background:transparent}#stage:not(.full) #viewer{right:7%}#craft .detailsGrid h3{line-height:1.1}}
 @media(max-width:660px){.wrap{padding-bottom:15px}#rail button{padding-top:3px}.inside{padding-top:16px}}
 @media(max-width:380px){#rail img{display:none}.finish h2{flex-wrap:wrap}.finish{gap:7px}}
+#stage #viewer,#stage.full #viewer{inset:0}
+#stage #model{filter:contrast(1.15) saturate(1.12)}
+#shadow{display:none}
+#stage.interactive .tools{right:16px}
+#loupe svg{width:16px}
+#stage #modes button{padding-inline:13px}
+@media(max-width:660px){#stage #modes button{font-size:11px;padding-inline:10px}#stage #loupe svg{width:14px}#stage.interactive .tools{right:9px}#stage #modes{left:10px;top:10px}#stage #expand{top:10px;right:10px}}
+
+#stage.interactive #photograph{display:none}
+#stage.interactive #viewer{opacity:1;transition:none}
+#stage.interactive #model{animation:enter3d .34s ease-out}
+@keyframes enter3d{from{opacity:.45}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#stage.interactive #model{animation:none}}
 

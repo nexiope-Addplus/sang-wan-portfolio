@@ -69,6 +69,7 @@ lucide/dist/esm/icons/trash-2.js:
 lucide/dist/esm/icons/type.js:
 lucide/dist/esm/icons/upload.js:
 lucide/dist/esm/icons/x.js:
+lucide/dist/esm/icons/zoom-in.js:
 lucide/dist/esm/lucide.js:
   /**
    * @license lucide v0.577.0 - ISC
