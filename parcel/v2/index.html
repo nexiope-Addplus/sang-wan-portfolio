@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf9f6"><title>Parcel — Personalised gifts in 3D</title><meta name="description" content="Design a leather cardholder, tumbler or notebook with initials and artwork in the Parcel 3D gift studio."><meta property="og:title" content="Parcel — The 3D Gift Studio"><meta property="og:description" content="Choose a gift and see your initials or logo take shape in real time."><meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/parcel/v2/media/0.jpg"><link rel="preload" as="image" href="media/0-main.webp"><link rel="icon" href="parcel.svg"><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head>
+<body>
+
+<header id="studio"><nav><a href="#collection">Collection <i data-icon="chevron"></i></a><a href="#craft">Craft</a></nav><a href="#studio" class="brand"><img src="parcel.svg" alt="">Parcel</a><div class="actions"><a href="#films" id="film"><i data-icon="play"></i> <span>Watch film</span></a><button id="bag"><i data-icon="bag"></i> Bag <span>0</span></button></div></header>
+<main><section id="stage" aria-label="Product preview"><div id="viewer"><div id="shadow"></div><canvas id="model" tabindex="0" aria-label="Drag to rotate your design"></canvas></div>
+<div id="photograph"><img id="backup" fetchpriority="high" src="media/0-main.webp" alt="Studio render of the finished gift"></div>
+<div id="modes"><button id="photo" class="selected">Studio</button><button id="live"><i data-icon="orbit"></i>3D view</button></div>
+<button id="expand" title="Expand preview" aria-label="Expand preview"><i data-icon="expand"></i></button>
+
+<div class="stagefooter"><button id="motion"><i data-icon="play"></i><span>Slide the cards</span></button>
+<div class="paging"><button id="prev" aria-label="Previous gift"><i data-icon="arrow"></i></button><span id="page">01</span><span class="slash">/</span>03<button id="nextGift" aria-label="Next gift"><i data-icon="arrow"></i></button></div></div>
+<div class="tools"><div class="hint"><i data-icon="move"></i>Drag to rotate</div><div class="capsule">
+<button id="less" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button><button id="more" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button><b></b>
+<button id="spin" title="Auto-rotate" aria-label="Auto-rotate"><i data-icon="orbit"></i></button><button id="reset" title="Reset angle" aria-label="Reset angle"><i data-icon="reset"></i></button><b></b><button id="save" title="Save preview" aria-label="Save preview"><i data-icon="download"></i></button></div></div>
+</section>
+
+<aside><div class="inside"><div id="rail"></div><div class="head"><div class="eyebrow">THE PERSONAL COLLECTION</div><div class="row title"><h1>Cardholder</h1><strong id="price"></strong></div><p id="desc"></p></div>
+<div class="row finish"><h2>Colour <em id="color"></em></h2><div id="colors"></div></div>
+<div class="row engraving"><h2>Personalisation</h2><div class="tabs"><button id="type">Text</button><button id="art">Upload logo</button></div></div>
+<div id="textBlock"><label class="input"><input aria-label="Engraving text" autocomplete="off" spellcheck="false" id="text" maxlength="18" placeholder="Your initials or name"><small id="count"></small></label>
+<div id="fonts"></div></div>
+<div id="logoBlock" hidden><label id="drop"><input type="file" accept="image/jpeg,image/png,image/webp" id="file" hidden><i data-icon="upload"></i><b>Upload your logo</b><small>PNG, JPG or WebP · up to 5 MB</small></label><div class="row"><button id="example">Try sample logo</button><button id="clear">Remove</button></div></div>
+<div class="row foil"><h2>Imprint</h2><div id="inks"></div></div>
+<details><summary><i data-icon="sliders"></i> Size & position <i data-icon="chevron"></i></summary><div id="sliders"></div></details>
+<label class="wrap"><i data-icon="gift"></i><span>Gift wrapping</span><em>+$8</em><input id="wrap" type="checkbox"></label>
+<div class="buy"><button class="primary" id="add"><span>Add to bag</span><span id="total"></span><i data-icon="arrow"></i></button></div>
+</div></aside></main>
+
+<section id="craft"><div class="craftTitle"><div class="eyebrow">THE MAKING OF PARCEL</div><h2>In the <em>details.</em></h2></div>
+<div class="detailsGrid"><article><a class="macro" href="media/3.jpg" target="_blank" rel="noopener"><img src="media/3-main.webp" alt="Saddle stitch" loading="lazy"><i data-icon="expand"></i></a><span>01</span><h3>Saddle stitch</h3><p>Cognac leather, burnished edges and a line of tonal stitches around three curved pockets.</p><button class="see">Slide the cards <i data-icon="arrow"></i></button></article><article><a class="macro" href="media/4.jpg" target="_blank" rel="noopener"><img src="media/4-main.webp" alt="Brushed steel" loading="lazy"><i data-icon="expand"></i></a><span>02</span><h3>Brushed steel</h3><p>A finely ridged cap, a brushed steel neck and a fluted grip that catches the light.</p><button class="see">Lift the lid <i data-icon="arrow"></i></button></article><article><a class="macro" href="media/5.jpg" target="_blank" rel="noopener"><img src="media/5-main.webp" alt="The first page" loading="lazy"><i data-icon="expand"></i></a><span>03</span><h3>The first page</h3><p>A gold border frames the leather cover. Open it to find a bookplate and two ribbon markers.</p><button class="see">Open the notebook <i data-icon="arrow"></i></button></article></div>
+</section>
+<footer><a href="#studio" class="brand"><img src="parcel.svg" alt="">Parcel</a><button id="help">Studio guide</button><span>Concept store · USD</span><a href="#studio">Back to top ↑</a></footer>
+<dialog><div class="row"><h2 id="heading"></h2><button id="close" aria-label="Close"><i data-icon="close"></i></button></div><div id="content"></div></dialog><output hidden></output></body></html>
+
