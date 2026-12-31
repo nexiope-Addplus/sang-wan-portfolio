@@ -1,33 +1,55 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>LUMIÈRE PARIS — Sérum de Lumière</title><meta name="theme-color" content="#fbf7f0"><meta name="description" content="Explore Sérum de Lumière, a fine golden serum. Discover the formula, watch the film and turn the bottle in 3D. Interactive skincare boutique concept."><meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/lumiere/assets/og.jpg"><link rel="icon" href="assets/seal.svg"><link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/italic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
-<body><header><nav><button id="menu" aria-label="Open menu"><i i="Menu"></i></button><a href="#shop">Shop</a><a href="#formula">Ingredients</a><a href="#ritual">The ritual</a></nav><a class="brand" href="#top">LUMIÈRE<span>PARIS</span></a><div class="tools"><button data-action="film" class="navfilm">Campaign film</button><button id="bag" data-action="cart"><i i="ShoppingBag"></i><span>Bag</span> (<b id="count">0</b>)</button></div></header>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>LUMIÈRE PARIS — Sérum de Lumière</title><meta name="theme-color" content="#fbf7f0"><meta name="description" content="Explore Sérum de Lumière, a fine golden serum. Discover the formula, watch the film and turn the bottle in 3D. Interactive skincare boutique concept."><meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/lumiere/assets/og.jpg"><link rel="icon" href="assets/seal.svg"><link rel="preload" href="assets/display.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/italic.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css?v=atelier2"></head>
+<body data-page="serum">
+<header>
+<button id="menu" aria-label="Open menu"><i i="Menu"></i></button>
+<a class="brand" href="#top">LUMIÈRE<span>PARIS</span></a>
+<button id="bag" data-action="cart" aria-label="Open bag"><i i="ShoppingBag"></i><span id="count">0</span></button>
+</header>
+<nav class="index" aria-label="Boutique"><a href="#top" aria-current="page">The serum</a><a href="#formula">Formula</a><a href="#ritual">Ritual</a><a href="#shop">Shop</a></nav>
 <main id="top">
-<section class="hero"><picture><source media="(max-width:760px)" srcset="assets/portrait.webp"><img src="assets/campaign.webp" fetchpriority="high" alt="Sérum de Lumière in amber glass, resting in ripples of golden light"></picture><div class="sunlight"></div>
-<div class="intro"><div class="eyebrow">Nº 01 <span></span> Radiance concentrate</div>
-<h1>Sérum de<br><em>Lumière</em></h1><p>A golden, silk-light serum for the quiet<br> moments of your daily ritual.</p>
-<div class="actions"><a class="solid" href="#shop">Shop the serum <i i="ArrowRight"></i></a><button data-action="film" class="play"><span><i i="Play"></i></span>Watch film</button></div></div>
-<a href="#story" class="explore"><i i="ArrowDown"></i>Scroll to discover</a>
-<a class="turn" href="#viewer"><i i="Rotate3d"></i>View in 360°</a></section>
-<section class="prologue pad"><div class="eyebrow">The first edition</div><h2>Light, <em>held in glass.</em></h2><p>Follow a single drop from the ridged gold cap to the silken surface below.</p></section>
-<section id="story" aria-label="The making of a ritual"><div class="sticky">
-<img id="back" src="reel/0.webp" alt=""><canvas id="scene" aria-label="The bottle opens, a drop falls, ripples spread, and a collection of luminous pearls forms."></canvas><div class="shade"></div>
-<div id="caption"><div class="eyebrow" id="chapter"></div><h2 id="line"></h2><p id="poem"></p></div>
-<div id="timeline"></div><a href="#formula" class="skip">Skip to ingredients<i i="ArrowDown"></i></a></div></section>
-<section id="formula" class="pair"><div class="visual"><img src="assets/actives.webp" loading="lazy" alt="Suspended golden spheres in a translucent serum"><div class="illuminate"></div><div class="nodes"></div></div>
-<div class="copy"><div class="eyebrow">Inside the formula</div><h2>Three notes.<br><em>One texture.</em></h2>
-<div id="ingredients"></div><button data-action="disclose" class="link">Formula details <i i="Plus"></i></button></div></section>
-<section id="shop" class="pair">
-<div class="gallery"><div id="gallery"><img id="product" src="assets/bottle.webp" loading="lazy" alt="Sérum de Lumière, 30 ml"><div id="viewer" hidden><canvas aria-label="Drag to rotate the bottle, use arrow keys to turn and plus or minus to zoom" tabindex="0"></canvas><div id="status" role="status">Preparing the bottle…</div><div class="v-controls"><button data-action="minus" aria-label="Zoom out"><i i="Minus"></i></button><button data-action="home" aria-label="Reset 3D view"><i i="RotateCcw"></i></button><button data-action="plus" aria-label="Zoom in"><i i="Plus"></i></button></div></div><button class="show360" data-action="rotate"><i i="Rotate3d"></i><span>Explore in 360°</span></button><div id="drag" hidden>Drag to rotate</div></div><div id="thumbs"></div></div>
-<div class="copy order"><div class="eyebrow">Nº 01 — Facial serum</div><h2>Sérum de <em>Lumière</em></h2><div class="between"><span>Radiance concentrate</span><strong id="price"></strong></div>
-<p>Apricot gold in the bottle. A fluid veil on the skin. Layer two or three drops between cleansing and your favourite moisturiser.</p>
+<section id="serum" class="spread">
+<div id="story" class="plate">
+<video id="sequence" muted loop playsinline preload="none" poster="assets/flacon.webp" aria-label="The serum bottle opens, a drop falls into ripples and gathers into pearls"></video>
+<button class="film" data-action="film"><i i="Play"></i> Campaign film <small>00:30</small></button>
+<button id="loopExit" hidden>Play all scenes <i i="ArrowRight"></i></button>
+<div class="transport">
+<button id="motion" aria-label="Play sequence"><i i="Play"></i></button>
+<div id="timeline" aria-label="Choose a scene"></div>
+<button id="expand" aria-label="Enlarge sequence"><i i="Maximize"></i></button>
+</div>
+</div>
+<div class="paper titlepage">
+<img class="engraving" src="assets/camellia.svg" alt="">
+<div class="eyebrow">Nº 01 <span></span> Radiance concentrate</div>
+<h1>Sérum de<br><em>Lumière</em></h1>
+<p>Camellia oil, squalane and hyaluronic acid<br>in a light serum with a satin finish.</p>
+<a href="#shop" class="solid">Shop the serum <span>From €118</span></a>
+<a href="#viewer" class="turn"><i i="Rotate3d"></i> View bottle in 360°</a>
+</div>
+</section>
+<section id="formula" class="spread" hidden>
+<div class="plate visual"><img src="assets/actives.webp" loading="lazy" alt="Golden spheres suspended in serum"><div class="nodes"></div></div>
+<div class="paper notes"><div class="eyebrow">The formula</div><h2>Inside <em>the drop.</em></h2>
+<div id="ingredients"></div><div class="between"><button data-action="disclose" class="link">Formula notes <i i="Plus"></i></button><a class="link" href="#ritual">How to use <i i="ArrowRight"></i></a></div>
+</div></section>
+<section id="ritual" class="spread" hidden>
+<div class="plate"><img class="ritual-img" src="assets/skin.webp" alt="A drop of serum on a cheek" loading="lazy"></div>
+<div class="paper ritual-text"><div class="eyebrow">The daily ritual</div><h2>Two or <em>three drops.</em></h2>
+<div id="steps"></div>
+<a class="link" href="#shop">Choose your bottle <i i="ArrowRight"></i></a>
+</div></section>
+<section id="shop" class="spread" hidden>
+<div class="plate gallery"><div id="gallery"><img id="product" src="assets/bottle.webp" loading="lazy" alt="Sérum de Lumière, 30 ml"><div id="viewer" hidden><canvas aria-label="Drag to rotate the bottle, use arrow keys to turn and plus or minus to zoom" tabindex="0"></canvas><div id="status" role="status">Preparing the bottle…</div><div class="v-controls"><button data-action="minus" aria-label="Zoom out"><i i="Minus"></i></button><button data-action="home" aria-label="Reset 3D view"><i i="RotateCcw"></i></button><button data-action="plus" aria-label="Zoom in"><i i="Plus"></i></button></div></div><button class="show360" data-action="rotate"><i i="Rotate3d"></i><span>Explore in 360°</span></button><div id="drag" hidden>Drag to rotate</div></div><div id="thumbs"></div></div>
+
+<div class="paper order"><div class="eyebrow">Nº 01 — Facial serum</div><h2>Sérum de <em>Lumière</em></h2><div class="between"><span>Radiance concentrate</span><strong id="price"></strong></div>
+
 <div class="label">Choose a size</div><div id="sizes" class="pick"></div>
 <div class="label">Presentation</div><div id="wrapping" class="pick"></div>
 <div class="buy"><div class="step"><button aria-label="Decrease quantity" data-action="less"><i i="Minus"></i></button><span id="qty">1</span><button aria-label="Increase quantity" data-action="more"><i i="Plus"></i></button></div><button class="solid" data-action="add" id="add"></button></div><small>Concept boutique · Checkout is a simulation.</small>
 <details><summary>Packaging & delivery<i i="Plus"></i></summary><p>The bottle comes in a protective carton. Choose the ivory presentation case for a gift. Delivery options appear at demo checkout. No parcels are shipped.</p></details></div>
 </section>
-<section id="ritual"><div class="ritual-text"><div class="eyebrow">The daily ritual</div><h2>A moment<br><em>of your own.</em></h2><div id="steps"></div><div class="controls"><button data-action="prev" aria-label="Previous step"><i i="ArrowLeft"></i></button><span id="position"></span><button data-action="next" aria-label="Next step"><i i="ArrowRight"></i></button></div></div><div class="panes"><img class="ritual-img" src="assets/pipette.webp" loading="lazy" alt="Glass pipette lifting from the bottle"></div></section>
-<section id="cinema"><img src="assets/cut.webp" loading="lazy" alt="Macro photograph of the fluted gold collar"><div><div class="eyebrow">The campaign</div><h2>La lumière <em>en mouvement</em></h2><button class="play" data-action="film"><span><i i="Play"></i></span>Play the film · 00:30</button></div></section>
-</main><footer><a href="#top" class="brand">LUMIÈRE<span>PARIS</span></a><div><a href="#shop">Shop the serum</a><a href="#formula">Ingredients</a><a href="#ritual">The ritual</a><button data-action="about">About this concept</button></div><div>Design concept by Sang Wan Seo · No orders or payments<a href="#top">Back to top ↑</a></div></footer>
-<dialog id="drawer" data-lenis-prevent></dialog><dialog id="movie" data-lenis-prevent></dialog>
-<div id="message" hidden role="status"></div>
-<script type="module" src="store.js"></script></body></html>
+
+</main>
+<dialog id="drawer"></dialog><dialog id="movie"></dialog><div id="message" hidden role="status"></div>
+<script type="module" src="store.js?v=atelier2"></script></body></html>

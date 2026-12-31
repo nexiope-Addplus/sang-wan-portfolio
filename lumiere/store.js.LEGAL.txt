@@ -20,33 +20,13 @@ gsap/CSSPlugin.js:
    * @author: Jack Doyle, jack@greensock.com
   */
 
-gsap/Observer.js:
-  /*!
-   * Observer 3.15.1
-   * https://gsap.com
-   *
-   * @license Copyright 2008-2026, GreenSock. All rights reserved.
-   * Subject to the terms at https://gsap.com/standard-license
-   * @author: Jack Doyle, jack@greensock.com
-  */
-
-gsap/ScrollTrigger.js:
-  /*!
-   * ScrollTrigger 3.15.1
-   * https://gsap.com
-   *
-   * @license Copyright 2008-2026, GreenSock. All rights reserved.
-   * Subject to the terms at https://gsap.com/standard-license
-   * @author: Jack Doyle, jack@greensock.com
-  */
-
-lucide/dist/esm/icons/arrow-down.js:
-lucide/dist/esm/icons/arrow-left.js:
 lucide/dist/esm/icons/arrow-right.js:
-lucide/dist/esm/icons/arrow-up-right.js:
 lucide/dist/esm/icons/check.js:
+lucide/dist/esm/icons/maximize.js:
 lucide/dist/esm/icons/menu.js:
+lucide/dist/esm/icons/minimize.js:
 lucide/dist/esm/icons/minus.js:
+lucide/dist/esm/icons/pause.js:
 lucide/dist/esm/icons/play.js:
 lucide/dist/esm/icons/plus.js:
 lucide/dist/esm/icons/rotate-3d.js:
