@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AUREL Residences — Engadin, Switzerland · Interactive 3D tour</title>
+<meta name="description" content="Three Alpine homes in one chalet. Select a level, open its furnished plan and walk through the rooms from day to night. An interactive architectural concept.">
+<meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/aurel/day.webp">
+<meta name="theme-color" content="#17232a"><link rel="icon" href="data:,">
+<link rel="preload" as="image" href="day.webp"><link rel="stylesheet" href="style.css"></head>
+<body data-page="outside" data-sky="0">
+<div id="world"><div id="land"><img src="day.webp" fetchpriority="high" alt="A three-storey chalet above the Engadin valley"><img src="dusk.webp" alt=""><img src="night.webp" alt=""><div id="slices"></div></div></div>
+<div id="model"></div><canvas id="snow" aria-hidden="true"></canvas><div id="shade"></div>
+<header>
+<button id="logo" aria-label="Aurel Residences, exterior"><svg viewBox="0 0 60 45" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 39 23 5l20 34H2Zm16 0L37 8l21 31H18Zm-7 0L30 8l20 31"/></svg><span>AUREL<small>RESIDENCES</small></span></button>
+<div class="sky glass" role="group" aria-label="Light and weather">
+<button data-t="0" aria-pressed="true" aria-label="Day" title="Day" data-icon="sun"><span>Day</span></button>
+<button data-t="1" aria-label="Sunset" title="Sunset" data-icon="dusk"><span>Sunset</span></button>
+<button data-t="2" aria-label="Night" title="Night" data-icon="night"><span>Night</span></button>
+<i></i><button id="flakes" data-icon="snow" title="Toggle snowfall" aria-label="Snowfall" aria-pressed="false"></button>
+</div>
+<button class="book" data-reserve>Book a visit <i data-icon="ne"></i></button>
+</header>
+<main>
+<section id="opening" aria-label="Exterior">
+<div id="intro"><div class="micro location"><i data-icon="pin"></i>Engadin, Switzerland</div>
+<h1>Alpine<br><em>living.</em></h1>
+<p>Three private residences<br>above the valley.</p>
+</div>
+<div id="pins"></div>
+<div id="selector"><div class="micro"><b></b>Select a residence</div><div id="homes"></div></div>
+</section>
+<section id="plan" hidden aria-label="Interactive floor plan">
+<div class="planPanel"><button class="back" id="toHouse" data-icon="left">Exterior</button>
+<div class="micro" id="level"></div><h2 id="title"></h2>
+<div id="price"></div>
+<div class="facts"></div><div id="rooms"></div>
+<button id="enter" class="solid" data-icon="walk">Walk inside</button>
+</div>
+<div id="tags"></div>
+<div id="planTools" class="glass"><button id="prev" aria-label="Previous residence" data-icon="left"></button><button id="tilt" data-icon="cube">3D view</button><button id="next" aria-label="Next residence" data-icon="right"></button></div>
+<div id="tip">Choose a room to step inside</div>
+</section>
+<section id="walk" hidden aria-label="Walkthrough">
+<button id="toPlan" class="back glass" data-icon="left">Floor plan</button>
+<div id="mapBox"><div id="map"></div><span id="here"></span></div>
+<div id="walkHint">Drag to look around <b>·</b> WASD or arrow keys to walk</div>
+<div id="joy" aria-label="Drag to walk"><span>↑</span><em>‹　 ›</em><i></i><span>↓</span></div>
+<button id="finishes" class="glass" data-icon="layers">Finishes</button>
+<div id="swatches" class="glass" hidden><button data-f="0">Natural</button><button data-f="1">Smoked oak</button><button data-f="2">Limestone</button></div>
+</section>
+</main>
+<footer><button id="about">Concept &amp; credits</button><span></span><button id="fs" aria-label="Full screen" title="Full screen" data-icon="max"></button></footer>
+<div id="loading" role="status" class="glass" hidden>Preparing the residence…</div>
+<dialog id="visit"><button class="close" aria-label="Close" data-icon="close"></button>
+<div class="micro">Aurel &nbsp; / &nbsp; Engadin</div>
+<form id="appointment"><h2>A private <em>visit.</em></h2><p>Choose a residence and a time for your viewing.</p>
+<label>Residence<select id="unit"></select></label><div class="fields"><label>Date<input id="date" type="date" required></label><label>Local time<select id="slot"><option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option></select></label></div>
+<label>Guests<select id="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option></select></label>
+<button class="solid">Preview appointment <i data-icon="right"></i></button>
+<small>Demonstration only. No information is sent.</small></form>
+<div id="confirmation" hidden><h2>Your <em>visit.</em></h2><p id="summary"></p><p>This is a preview. No appointment has been booked.</p><button id="revise" class="solid">Change details</button></div></dialog>
+<dialog id="credits"><button class="close" aria-label="Close" data-icon="close"></button><div class="micro">An architectural study</div>
+<h2>Aurel <em>Residences</em></h2><p>Design and development by Sang Wan Seo. A fictional Swiss property. Prices, dimensions and availability are illustrative.</p>
+<p>The exterior and mountain views are AI-generated. The three furnished interiors use Blender Cycles lighting, adapted Quixel Megascans materials and NVIDIA SimReady objects. Three.js, WebGL 2 and GSAP power the interactive tour.</p>
+<p>Choose a level. Select a room on the plan, then drag to look around. Walk using the round control or WASD. Press Esc to return.</p>
+<a href="credits.txt" target="_blank" rel="noopener">Materials &amp; licences ↗</a></dialog>
+<noscript>Enable JavaScript to explore the residences.</noscript>
+<script src="app.js" defer></script></body></html>

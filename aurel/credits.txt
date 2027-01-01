@@ -1,0 +1,20 @@
+AUREL RESIDENCES
+Interactive architectural concept by Sang Wan Seo. No real property or bookings.
+Exterior and Alpine landscape imagery created with AI for this project.
+Three distinct furnished plans. Furniture from the original ORMA models.
+Blender Cycles day and night lighting, converted to per-scene UV atlases.
+
+NVIDIA SimReady Assets © NVIDIA Corporation
+decor_vase_b01 adapted from USD, rescaled, simplified, resurfaced and placed in the interiors.
+https://huggingface.co/datasets/nvidia/simready-assets
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+No endorsement implied.
+
+Quixel Megascans via Fab, incorporated into the furnished scenes.
+Herringbone Mult Parquet uejnbefv, Ziarat White Marble tgzkdehv,
+Plain Wool umonab2dy, Leather xjghdgl. Raw assets not distributed.
+American walnut veneer by Poly Haven, CC0
+https://polyhaven.com/a/american_walnut_veneer
+
+Three.js / WebGL 2, GSAP. Typography from the portfolio collection.
