@@ -56,10 +56,28 @@
    }
  })
 
+ document.querySelectorAll('.lightStudy').forEach(study => {
+   const controls = study.querySelectorAll('[data-mode]')
+   const roomLink = study.parentElement.querySelector('.visitRoom')
+   controls.forEach(button => button.addEventListener('click', () => {
+     const mode = button.dataset.mode
+     study.dataset.light = mode
+     controls.forEach(item => item.setAttribute('aria-pressed', item === button))
+     study.querySelectorAll('img').forEach((img, index) => img.setAttribute('aria-hidden', index !== Number(mode === 'night')))
+     if (roomLink) {
+       const target = new URL(roomLink.href)
+       if (mode === 'day') target.searchParams.set('light','day')
+       else target.searchParams.delete('light')
+       study.querySelector('a').href = roomLink.href = target.href
+     }
+   }))
+ })
+
  const scenes = [
+   ['ORMA','Furniture  /  Interactive 3D','See the same leather sofa in two lights. Change the upholstery, swap the base and preview it in your room with AR.','Design a sofa','orma/atelier/#design/sera/1/5/1/0','orma15','Play film','00:15'],
+   ['Le Salon','Paris bistro  /  Virtual tour','Walk through a Paris bistro, find a window seat and open the menu. Try the booking demo from your table.','Walk inside','https://nexiope-addplus.github.io/lumiere-paris-demo/salon/?lang=en#visite','lumiere','Play film','00:30'],
    ['VELORÉ','E-commerce  /  Virtual try-on','An eyewear store where you can rotate the frames in 3D and try them on in your browser.','Explore store','velore/v2/','velore','Play reel','00:15'],
    ['Parcel','Personalised gifts  /  Three.js','See your name pressed into leather. Try a logo in gold foil and rotate the piece to catch the light.','Open studio','parcel/v2/?view=3d','parcel-demo','Play demo','00:30'],
-   ['Lumière','Hospitality  /  Immersive web','Step inside a Paris bistro, choose a table and explore the menu in a 3D restaurant concept.','Visit bistro','https://nexiope-addplus.github.io/lumiere-paris-demo/edition/?lang=en','lumiere','Play film','00:30'],
    ['Rehab OS','Healthcare  /  Web application','Move a digital arm, compare shoulder angles and see how an assessment becomes an exercise plan.','Try assessment','#rehab','narrated','Play demo','01:00'],
    ['Smart thermometer','Product design  /  WebGL','Turn the device, switch from temperature to camera mode and compare six finishes.','Open showroom','#showroom','thermometer','Play reel','00:15']
  ]
