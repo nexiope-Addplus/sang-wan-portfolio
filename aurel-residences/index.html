@@ -20,7 +20,7 @@
 <section id="inside" inert><div id="where" aria-live="polite"><b></b><small></small></div><p id="hint">Drag to look around. Select a ring on the floor to move.</p></section>
 </main>
 <nav id="rooms" aria-label="Rooms"></nav>
-<label id="light"><span>Afternoon</span><input type="range" min="0" max="100" value="0" aria-label="Time of day, afternoon to evening"><span>Evening</span></label>
+<div id="light" role="group" aria-label="Time of day"><button aria-pressed="true">Afternoon</button><button aria-pressed="false">Evening</button></div>
 <footer><button data-open="about">About this work</button></footer>
 <div id="load" role="status"><i></i><span>Opening the shutters</span></div><div id="toast" role="status"></div>
 <dialog id="visit" aria-label="Book a visit"><button class="x">Close</button><form><h2>Book a visit</h2><label>Residence<select id="vres"></select></label><label>Date<input id="date" type="date" required></label><label>Time<select id="slot"><option>10:00</option><option>12:00</option><option>15:00</option><option selected>17:30</option></select></label><button class="main">Preview the visit</button><small>Aurel is a fictional property. Nothing is sent or booked.</small></form>
