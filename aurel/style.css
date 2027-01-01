@@ -86,4 +86,5 @@ body{height:100dvh}#model{user-select:none}
 @media(min-width:801px){#intro{text-shadow:0 2px 20px #060d16aa}h1{font-size:clamp(76px,min(7.85vw,13.8vh),168px)}}
 @media(max-width:420px){.home{padding-inline:3px}.pin{width:28px;height:28px}.facts{gap:9px}#planTools #tilt{padding-inline:4px}#enter{padding-inline:13px}}
 @media(max-width:365px){.facts{bottom:-14px;font-size:11px}.facts small{font-size:9px}#intro{top:20%}.pin{width:23px;height:23px}#planTools #tilt svg{display:none}}
-
+#levels{display:flex;gap:2px;border-top:1px solid #ffffff32;margin-top:9px;padding-top:6px}#levels button{flex:1;border-radius:7px;font-size:12px;min-height:31px;font-variant-numeric:tabular-nums}#levels button[aria-pressed=true]{background:#f6f3eb;color:#1f282e}#levels button:hover{box-shadow:inset 0 0 0 1px #fffc}
+@media(max-width:800px){#levels button{font-size:10px;min-height:28px}#levels{margin-top:6px;padding-top:5px}}

@@ -4,7 +4,7 @@
 <meta name="description" content="Three Alpine homes in one chalet. Select a level, open its furnished plan and walk through the rooms from day to night. An interactive architectural concept.">
 <meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/aurel/day.webp">
 <meta name="theme-color" content="#17232a"><link rel="icon" href="data:,">
-<link rel="preload" as="image" href="day.webp"><link rel="stylesheet" href="style.css"></head>
+<link rel="preload" as="image" href="day.webp"><link rel="stylesheet" href="style.css?v=2"></head>
 <body data-page="outside" data-sky="0">
 <div id="world"><div id="land"><img src="day.webp" fetchpriority="high" alt="A three-storey chalet above the Engadin valley"><img src="dusk.webp" alt=""><img src="night.webp" alt=""><div id="slices"></div></div></div>
 <div id="model"></div><canvas id="snow" aria-hidden="true"></canvas><div id="shade"></div>
@@ -40,7 +40,7 @@
 </section>
 <section id="walk" hidden aria-label="Walkthrough">
 <button id="toPlan" class="back glass" data-icon="left">Floor plan</button>
-<div id="mapBox"><div id="map"></div><span id="here"></span></div>
+<div id="mapBox"><div id="map"></div><span id="here"></span><div id="levels" role="group" aria-label="Switch residences"><button title="Garden" aria-label="Ground floor, Garden">01</button><button title="Panorama" aria-label="First floor, Panorama">02</button><button title="Penthouse" aria-label="Top floor, Penthouse">03</button></div></div>
 <div id="walkHint">Drag to look around <b>·</b> WASD or arrow keys to walk</div>
 <div id="joy" aria-label="Drag to walk"><span>↑</span><em>‹　 ›</em><i></i><span>↓</span></div>
 <button id="finishes" class="glass" data-icon="layers">Finishes</button>
@@ -63,4 +63,4 @@
 <p>Choose a level. Select a room on the plan, then drag to look around. Walk using the round control or WASD. Press Esc to return.</p>
 <a href="credits.txt" target="_blank" rel="noopener">Materials &amp; licences ↗</a></dialog>
 <noscript>Enable JavaScript to explore the residences.</noscript>
-<script src="app.js" defer></script></body></html>
+<script src="app.js?v=2" defer></script></body></html>

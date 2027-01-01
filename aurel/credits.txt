@@ -1,7 +1,8 @@
 AUREL RESIDENCES
 Interactive architectural concept by Sang Wan Seo. No real property or bookings.
 Exterior and Alpine landscape imagery created with AI for this project.
-Three distinct furnished plans. Furniture from the original ORMA models.
+Three distinct furnished plans. Custom sewn upholstery and bedding, with additional pieces from ORMA.
+Real-time planar glazing reflections and three independent floor layouts.
 Blender Cycles day and night lighting, converted to per-scene UV atlases.
 
 NVIDIA SimReady Assets © NVIDIA Corporation
