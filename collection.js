@@ -2,6 +2,7 @@
 ;(() => {
  const paths={parcel:'parcel/v2/media/parcel.mp4',orma15:'orma/media/orma15.mp4',orma30:'orma/media/orma30.mp4',serum15:'lumiere/assets/Lumiere-Paris-15s.mp4',serum30:'lumiere/assets/Lumiere-Paris-30s.mp4'}
  const films = {
+   aurel:'AUREL Residences · From floor plan to nightfall',
    parcel:'Parcel · Brand film','parcel-demo':'Parcel · Live engraving',
    orma15:'ORMA · Short cut',orma30:'ORMA · Furniture collection',
    serum15:'Lumière Paris · Serum short',serum30:'Lumière Paris · Skincare film',
@@ -73,7 +74,19 @@
    }))
  })
 
+ const suiteButtons = [...document.querySelectorAll('#aurel [data-room]')]
+ suiteButtons.forEach(button=>button.onclick=()=>{
+   suiteButtons.forEach(item=>item.setAttribute('aria-pressed',item===button))
+   const link=$('suiteImage'),img=link.querySelector('img')
+   link.href=$('suiteEntry').href='aurel/#'+button.dataset.room
+   const label=({plan:'Open floor plan',bedroom:'Enter at night'})[button.dataset.image]||'Enter '+button.textContent
+   $('suiteEntry').textContent=label+' ↗'
+   img.alt=label+' at AUREL Residences'
+   img.src=root+'aurel-'+button.dataset.image+'.webp'
+   if(!reduce.matches)img.animate([{opacity:.48},{opacity:1}],{duration:370})
+ })
  const scenes = [
+   ['AUREL','Alpine residences  /  3D tour','Choose a floor plan, step into a room and watch the light change across three alpine homes.','Explore homes','aurel/','aurel','Play tour','00:14'],
    ['ORMA','Furniture  /  Interactive 3D','See the same leather sofa in two lights. Change the upholstery, swap the base and preview it in your room with AR.','Design a sofa','orma/atelier/#design/sera/1/5/1/0','orma15','Play film','00:15'],
    ['Le Salon','Paris bistro  /  Virtual tour','Walk through a Paris bistro, find a window seat and open the menu. Try the booking demo from your table.','Walk inside','https://nexiope-addplus.github.io/lumiere-paris-demo/salon/?lang=en#visite','lumiere','Play film','00:30'],
    ['VELORÉ','E-commerce  /  Virtual try-on','An eyewear store where you can rotate the frames in 3D and try them on in your browser.','Explore store','velore/v2/','velore','Play reel','00:15'],
