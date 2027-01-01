@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AUREL Residences — A living room above the Engadin</title>
+<meta name="description" content="Step inside an Alpine living room. Move between four places, look around in every direction and watch the light change from day to night. An interactive architectural concept.">
+<meta property="og:title" content="AUREL Residences"><meta property="og:description" content="An Alpine living room you can step into, from morning light to firelight."><meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/aurel-living/cover.jpg">
+<meta name="theme-color" content="#1b1713"><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=4"></head>
+<body class="intro" data-time="day">
+<canvas id="view" aria-label="Living room, drag to look around"></canvas><div id="veil"></div><div id="marks"></div>
+<header>
+<button id="logo" aria-label="Aurel Residences, back to the start"><span>AUREL</span></button>
+<div id="sky" role="group" aria-label="Time of day"><button aria-pressed="true">Day</button><button aria-pressed="false">Sunset</button><button aria-pressed="false">Night</button></div>
+<button class="text" data-open="visit">Book a visit</button>
+</header>
+<main>
+<section id="opening"><h1>Winter stays<br>outside.</h1><p>A private residence above the Engadin valley, built in oak, clay and marble.</p><button id="enter" class="main">Step inside</button></section>
+<section id="tour" aria-label="Room tour">
+<div id="where" aria-live="polite"><b></b><small></small></div>
+<svg id="map" viewBox="-4.9 -3.7 9.8 7.5" role="group" aria-label="Floor plan, choose a place"><rect class="wall" x="-4.2" y="-3" width="8.4" height="6.2"/><path class="glass" d="M-4.2-3H4.2"/>
+<g class="fur"><rect x="-4.2" y="-1.7" width=".5" height="3.6"/><rect x="-2.05" y=".95" width="3.2" height=".95" rx=".2"/><circle cx="-.5" cy="-.2" r=".5"/><circle cx=".22" cy=".05" r=".27"/><rect x="-2.7" y="-1.6" width=".8" height=".8" rx=".3"/><rect x=".95" y="-1.6" width=".8" height=".8" rx=".1"/><rect x="3.65" y="-1.75" width=".52" height="2.4"/><rect x="-2.3" y="3" width="4.6" height=".2"/></g>
+<path id="cone" d="M0 0-.95-1.5A1.8 1.8 0 0 1 .95-1.5Z"/>
+<g class="dot" tabindex="0" role="button" aria-label="The entrance" transform="translate(3 1.8)"><circle class="hit" r=".75"/><circle r=".2"/></g><g class="dot" tabindex="0" role="button" aria-label="The hearth" transform="translate(-2.35 .1)"><circle class="hit" r=".75"/><circle r=".2"/></g><g class="dot" tabindex="0" role="button" aria-label="The window" transform="translate(.35 -2.05)"><circle class="hit" r=".75"/><circle r=".2"/></g><g class="dot" tabindex="0" role="button" aria-label="The library" transform="translate(-2.75 2.35)"><circle class="hit" r=".75"/><circle r=".2"/></g></svg>
+<p id="hint">Drag to look around. Select a ring on the floor to move.</p>
+</section></main>
+<aside id="card" inert><button aria-label="Close note">Close</button><b></b><p></p><small></small></aside>
+<footer><button class="text" data-open="credits">About this work</button><button class="text" id="fs">Full screen</button></footer>
+<div id="load" class="on" role="status"><span>Lighting the fire</span></div><div id="toast" role="status"></div>
+<dialog id="visit" aria-label="Book a visit"><button class="x" aria-label="Close">Close</button>
+<form><h2>See it in person</h2><p>Choose a day and we will meet you at the house.</p><label>Date<input id="date" type="date" required></label><label>Local time<select id="slot"><option>10:00</option><option>12:00</option><option>14:00</option><option>16:00</option></select></label><button class="main">Preview the visit</button><small>This is a demonstration. Nothing is sent or booked.</small></form>
+<div id="done" hidden><h2>Your visit</h2><p id="sum"></p><p>This is only a preview. Nothing has been booked.</p><button id="again" class="main">Change the details</button></div></dialog>
+<dialog id="credits" aria-label="About this work"><button class="x" aria-label="Close">Close</button><h2>About this work</h2><p>Designed and built by Sang Wan Seo. Aurel is a fictional property.</p>
+<p>The room was modelled to real dimensions and lit in Blender Cycles. Each place is a full 360° render with measured depth, so moving between them shows true perspective. Three.js and WebGL 2 draw the room, the moving fire and the snow. GSAP handles the transitions.</p>
+<p>Materials and objects include Quixel Megascans, NVIDIA SimReady and Poly Haven. The mountain view is AI-generated.</p><p>Keys: arrows to look, 1 to 4 to move, scroll to zoom.</p><a href="credits.txt" target="_blank" rel="noopener">Materials and licences</a></dialog>
+<noscript>Turn on JavaScript to step inside the room.</noscript><script src="app.js?v=4" defer></script></body></html>

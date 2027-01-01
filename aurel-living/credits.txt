@@ -1,0 +1,23 @@
+AUREL RESIDENCES
+Interactive architectural concept by Sang Wan Seo. A fictional property; no real bookings.
+
+Room design, modelling, cloth simulation and lighting: Blender Cycles.
+Interactive viewer: Three.js (MIT), WebGL 2, GSAP (standard licence).
+Mountain panorama created with AI for this project.
+
+NVIDIA SimReady Assets, (c) NVIDIA Corporation
+decor_vase_b01 and decor_plant_dried_vase_a01, rescaled, resurfaced and rendered in the scene.
+https://huggingface.co/datasets/nvidia/simready-assets
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+No endorsement implied.
+
+Quixel Megascans via Fab, used as surface materials in the rendered scene:
+Herringbone Mult Parquet uejnbefv, Ziarat White Marble tgzkdehv, Plain Wool umonab2dy.
+Only finished renders are published. No source assets are distributed.
+
+Poly Haven, CC0, https://polyhaven.com
+Modern Arm Chair 01, Mid Century Lounge Chair, Modern Wooden Cabinet, Modern Ceiling Lamp 01,
+Potted Plant 02, Pachira Aquatica 01, Ceramic Vase 01, Wooden Bowl 01, Decorative Book Set 01,
+Throw Pillows 01, Curly Teddy Natural, Rough Linen, Clay Plaster, White Oak Veneer,
+American Walnut Veneer, Lago Disola HDRI.
