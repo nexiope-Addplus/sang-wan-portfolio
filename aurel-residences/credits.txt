@@ -1,0 +1,15 @@
+AUREL Residences - materials and licences
+
+Aurel is a fictional property. Prices, availability and plans are examples.
+
+Modelling, lighting, rendering: Blender 5.2 (Cycles). Real-time view: Three.js (MIT), WebGL 2. Motion: GSAP (standard licence).
+
+AI image generation (OpenAI, via Codex): the facade photographs (day and evening) and the living, dining and bedroom photographs were finished from the original 3D renders. They are not photographs of a real building.
+
+Quixel Megascans (Fab licence): oak herringbone floor, Ziarat marble, top-grain leather, wool. Shown only as part of rendered scenes.
+
+NVIDIA SimReady assets (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): plate, fork, knife, wine glass, vase, dried plant. Source: https://huggingface.co/datasets/nvidia/simready-assets . Changes: scaled, re-materialised, simplified for the 3D home.
+
+Poly Haven (CC0, https://polyhaven.com): trees, lounge chair, armchair, pendant lamp, cushions, wooden bowl, stone, plaster, oak, linen and boucle surfaces.
+
+Fonts: Bodoni Moda, Manrope (SIL Open Font License 1.1).
