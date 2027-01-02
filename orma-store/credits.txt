@@ -1,0 +1,13 @@
+ORMA furniture store - materials and licences
+
+ORMA is a concept store. Products, prices, cart and checkout are for demonstration. Nothing is sold, charged or shipped.
+
+Furniture design and 3D models: made for this project in Blender 5.2. Product, close-up, dimension and room images are direct Cycles renders of those models. No AI image generation was used.
+
+Real-time 3D: Three.js (MIT), WebGL 2. Model compression: Draco (Apache 2.0).
+
+Poly Haven (CC0, https://polyhaven.com): oak, walnut, linen and boucle surfaces; plant, vase, bowl and books in the room scenes.
+
+Travertine and leather surfaces: generated for this project.
+
+Font: DM Sans (SIL Open Font License 1.1).
