@@ -1,20 +1,19 @@
-const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion: reduce)'),salonUrl='https://nexiope-addplus.github.io/lumiere-paris-demo/salon/?lang=en#visite'
-// key: name, what it is, group, link
+const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion: reduce)')
+// key: name, what it is, group, page (pages are written by pages.cjs)
 const work={
-  gifts:['Parcel','Custom gifts','Stores','parcel-works/'],
-  homes:['AUREL','Real estate','Places','aurel-residences/'],
-  field:['Aeris','Field service','Apps','aeris-field/'],
-  eyewear:['VELORÉ','Eyewear','Stores','velore/v2/'],
-  room:['ORMA','Furniture','Stores','orma-store/'],
-  salon:['Le Salon','Restaurant','Places',salonUrl],
-  serum:['Lumière','Skincare','Stores','lumiere/'],
-  rehab:['Rehab OS','Healthcare','Apps','rehab.html'],
-  strata:['STRATA','Menswear','Stores','strata/v3/'],
-  device:['Thermometer','Electronics','Products','showroom.html'],
-  leather:['Parcel Leather','Personalisation','Products','parcel/v2/?view=3d'],
-  ward:['Hospital room','Simulator','Places','space.html']
+  gifts:['Parcel','Custom gifts','Stores','work/parcel/'],
+  homes:['AUREL','Real estate','Places','work/aurel/'],
+  field:['Aeris','Field service','Apps','work/aeris/'],
+  eyewear:['VELORÉ','Eyewear','Stores','work/velore/'],
+  room:['ORMA','Furniture','Stores','work/orma/'],
+  salon:['Le Salon','Restaurant','Places','work/le-salon/'],
+  serum:['Lumière','Skincare','Stores','work/lumiere/'],
+  rehab:['Rehab OS','Healthcare','Apps','work/rehab-os/'],
+  strata:['STRATA','Menswear','Stores','work/strata/'],
+  device:['Thermometer','Electronics','Products','work/thermometer/'],
+  leather:['Parcel Leather','Personalisation','Products','work/parcel-leather/'],
+  ward:['Hospital room','Simulator','Places','work/hospital-room/']
 }
-for(const w of Object.values(work))if(!w[3].startsWith('http'))w[3]='../'+w[3]
 const films=[['Lumière','Skincare','serum-loop','lumiere/assets/Lumiere-Paris-30s.mp4','lumiere/assets/og.jpg'],['Rehab OS','Healthcare','rehab-cinema-loop','assets/collection/rehab-cinema.mp4','assets/collection/rehab-cinema.webp'],['VELORÉ','Eyewear','velore-loop','assets/collection/velore.mp4','assets/collection/velore.jpg'],['Thermometer','Electronics','thermometer-loop','assets/collection/thermometer.mp4','assets/collection/thermometer.jpg'],['Parcel','Leather goods','parcel-loop','assets/collection/parcel-demo.mp4','parcel/v2/media/0-main.webp'],['ORMA','Furniture','orma-loop','orma/media/orma30.mp4','orma/media/lido.webp']].map(f=>[f[0],f[1],f[2],'../'+f[3],'../'+f[4]])
 
 // Cards play a recording of the site in use while they are on screen
@@ -68,3 +67,8 @@ field.addEventListener('click',e=>{if(moved>5)e.preventDefault()})
 new ResizeObserver(size).observe(open);document.fonts.ready.then(size)
 new IntersectionObserver(([e])=>{const was=on;on=e.isIntersecting;if(on&&!was){last=0;requestAnimationFrame(tick)}}).observe(open)
 born=performance.now();size();requestAnimationFrame(tick)
+
+// A card grows into the recording on its project page, and back again
+const mark=u=>{for(const c of document.querySelectorAll('.card')){const r=c.getBoundingClientRect();c.firstElementChild.style.viewTransitionName=c.href===u&&r.bottom>0&&r.top<innerHeight?'shot':''}}
+addEventListener('pageswap',e=>mark(e.activation?.entry?.url))
+addEventListener('pagereveal',e=>{if(!e.viewTransition)return;mark(window.navigation?.activation?.from?.url);e.viewTransition.finished.finally(()=>mark())})
