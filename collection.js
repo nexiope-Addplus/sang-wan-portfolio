@@ -85,6 +85,29 @@
    img.src=root+'aurel-'+button.dataset.image+'.webp'
    if(!reduce.matches)img.animate([{opacity:.48},{opacity:1}],{duration:370})
  })
+ // AUREL Cliffside: the plan button plays the flight, then rests on the plan it lands on
+ const cliff=$('aurel-cliff'),cliffImg=cliff.querySelector('.scene img'),flight=cliff.querySelector('video')
+ const cliffButtons=[...cliff.querySelectorAll('[data-cliff]')]
+ const land=()=>{flight.pause();flight.classList.remove('on')}
+ flight.addEventListener('ended',land)
+ flight.addEventListener('error',land)
+ cliffButtons.forEach(button=>button.onclick=async()=>{
+   cliffButtons.forEach(item=>item.setAttribute('aria-pressed',item===button))
+   land()
+   const src=root+'cliff-'+button.dataset.cliff+'.webp',still=()=>{cliffImg.src=src;cliffImg.alt=button.dataset.alt}
+   if(button.dataset.cliff==='plan'&&!reduce.matches){
+     if(!flight.src)flight.src=flight.dataset.flight
+     flight.currentTime=0
+     try{
+       await flight.play()
+       if(button.getAttribute('aria-pressed')!=='true')return land()
+       flight.classList.add('on')
+       return still()
+     }catch{land();if(button.getAttribute('aria-pressed')!=='true')return}
+   }
+   still()
+   if(!reduce.matches)cliffImg.animate([{opacity:.48},{opacity:1}],{duration:370})
+ })
  const scenes = [
    ['AUREL','Alpine residences  /  3D tour','Choose a floor plan, step into a room and watch the light change across three alpine homes.','Explore homes','aurel/','aurel','Play tour','00:14'],
    ['ORMA','Furniture  /  Interactive 3D','See the same leather sofa in two lights. Change the upholstery, swap the base and preview it in your room with AR.','Design a sofa','orma/atelier/#design/sera/1/5/1/0','orma15','Play film','00:15'],
