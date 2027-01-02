@@ -115,6 +115,13 @@
    shopImg.src=root+'store-'+button.dataset.shop+'.webp';shopImg.alt=button.dataset.alt
    if(!reduce.matches)shopImg.animate([{opacity:.48},{opacity:1}],{duration:370})
  })
+ // Aeris Field Service: previews swap in place
+ const field=$('aeris-field'),fieldImg=field.querySelector('.scene img'),fieldButtons=[...field.querySelectorAll('[data-field]')]
+ fieldButtons.forEach(button=>button.onclick=()=>{
+   fieldButtons.forEach(item=>item.setAttribute('aria-pressed',item===button))
+   fieldImg.src=root+'field-'+button.dataset.field+'.webp';fieldImg.alt=button.dataset.alt
+   if(!reduce.matches)fieldImg.animate([{opacity:.48},{opacity:1}],{duration:370})
+ })
  const scenes = [
    ['AUREL','Alpine residences  /  3D tour','Choose a floor plan, step into a room and watch the light change across three alpine homes.','Explore homes','aurel/','aurel','Play tour','00:14'],
    ['ORMA','Furniture  /  Interactive 3D','See the same leather sofa in two lights. Change the upholstery, swap the base and preview it in your room with AR.','Design a sofa','orma/atelier/#design/sera/1/5/1/0','orma15','Play film','00:15'],
