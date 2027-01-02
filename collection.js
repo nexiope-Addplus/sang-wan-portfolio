@@ -129,14 +129,15 @@
    worksImg.src=root+'works-'+button.dataset.works+'.webp';worksImg.alt=button.dataset.alt
    if(!reduce.matches)worksImg.animate([{opacity:.48},{opacity:1}],{duration:370})
  })
+ // name, field, text, button, link, film, film button, length, tone, lettering, ground colour
  const scenes = [
-   ['AUREL','Alpine residences  /  3D tour','Choose a floor plan, step into a room and watch the light change across three alpine homes.','Explore homes','aurel/','aurel','Play tour','00:14'],
-   ['ORMA','Furniture  /  Interactive 3D','See the same leather sofa in two lights. Change the upholstery, swap the base and preview it in your room with AR.','Design a sofa','orma/atelier/#design/sera/1/5/1/0','orma15','Play film','00:15'],
-   ['Le Salon','Paris bistro  /  Virtual tour','Walk through a Paris bistro, find a window seat and open the menu. Try the booking demo from your table.','Walk inside','https://nexiope-addplus.github.io/lumiere-paris-demo/salon/?lang=en#visite','lumiere','Play film','00:30'],
-   ['VELORÉ','E-commerce  /  Virtual try-on','An eyewear store where you can rotate the frames in 3D and try them on in your browser.','Explore store','velore/v2/','velore','Play reel','00:15'],
-   ['Parcel','Personalised gifts  /  Three.js','See your name pressed into leather. Try a logo in gold foil and rotate the piece to catch the light.','Open studio','parcel/v2/?view=3d','parcel-demo','Play demo','00:30'],
-   ['Rehab OS','Healthcare  /  Web application','Move a digital arm, compare shoulder angles and see how an assessment becomes an exercise plan.','Try assessment','#rehab','narrated','Play demo','01:00'],
-   ['Smart thermometer','Product design  /  WebGL','Turn the device, switch from temperature to camera mode and compare six finishes.','Open showroom','#showroom','thermometer','Play reel','00:15']
+   ['Parcel','Personalised products  /  Live 3D','Type a name and watch it engraved on the product. Paste a team list and check forty at once.','Engrave a name','parcel-works/','','','','light','sans','#f2b8ae'],
+   ['Aeris','Operations software  /  Working prototype','Drag a late job to another technician. Every arrival time updates, and so does the phone in the van.','Open the board','aeris-field/','','','','light','sans','#fcd02b'],
+   ['ORMA Store','E-commerce  /  Room planner','Enter your room size, place the furniture at true scale and see the price before you order.','Visit the store','orma-store/','','','','light','sans','#c6bcb2'],
+   ['AUREL','Cliffside residences  /  Virtual tour','Pick a home on a Mediterranean cliff. Fly into its floor plan, then step inside by day or evening.','Choose a residence','aurel-residences/','','','','dark','serif','#0b1322'],
+   ['VELORÉ','E-commerce  /  Virtual try-on','An eyewear store where you can rotate the frames in 3D and try them on in your browser.','Explore store','velore/v2/','velore','Play reel','00:15','dark','serif','#1f0208'],
+   ['Lumière','Beauty boutique  /  Product film','Turn the bottle in 3D, explore the texture and follow the morning ritual.','Visit the boutique','lumiere/','serum30','Play film','00:30','light','serif','#dcc3b0'],
+   ['Le Salon','Paris bistro  /  Virtual tour','Walk through a Paris bistro, find a window seat and open the menu. Try the booking demo from your table.','Walk inside','https://nexiope-addplus.github.io/lumiere-paris-demo/salon/?lang=en#visite','lumiere','Play film','00:30','dark','serif','#0a0c10']
  ]
  const hero = $('featured'), art = [...hero.querySelector('.featureArt').children]
  const tabs = [...hero.querySelectorAll('.featureNav button')]
@@ -150,6 +151,8 @@
    hero.dataset.slide = current
    art.forEach((node,i) => {
      node.classList.toggle('on',i === current)
+     // Pictures load when their slide, or the one before it, is showing
+     if (i === current || i === (current+1) % art.length) node.parentElement.querySelectorAll(`:scope > :nth-child(${i+1})[data-src], :scope > :nth-child(${i+1}) [data-src]`).forEach(img => {img.src = img.dataset.src; img.removeAttribute('data-src')})
      tabs[i].setAttribute('aria-pressed',i === current)
      if (!node.dataset.scene) return
      if (active && i === current) {
@@ -162,13 +165,17 @@
  }
  function choose(index) {
    current = (index + tabs.length) % tabs.length
-   const [name, field, text, label, href, key, verb, length] = scenes[current]
+   const [name, field, text, label, href, key, verb, length, tone, type, ground] = scenes[current]
    $('headline').textContent = name
    $('discipline').textContent = field
    $('hook').textContent = text
    action.href = href
    action.textContent = label
+   watch.hidden = !key
    watch.dataset.play = key
+   hero.dataset.tone = tone
+   hero.dataset.type = type
+   hero.style.setProperty('--ground',ground)
    watch.querySelector('span').textContent = verb
    watch.querySelector('small').textContent = length
    elapsed = 0
