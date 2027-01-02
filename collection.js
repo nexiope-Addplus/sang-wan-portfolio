@@ -108,6 +108,13 @@
    still()
    if(!reduce.matches)cliffImg.animate([{opacity:.48},{opacity:1}],{duration:370})
  })
+ // ORMA Store: previews swap in place
+ const shop=$('orma-store'),shopImg=shop.querySelector('.scene img'),shopButtons=[...shop.querySelectorAll('[data-shop]')]
+ shopButtons.forEach(button=>button.onclick=()=>{
+   shopButtons.forEach(item=>item.setAttribute('aria-pressed',item===button))
+   shopImg.src=root+'store-'+button.dataset.shop+'.webp';shopImg.alt=button.dataset.alt
+   if(!reduce.matches)shopImg.animate([{opacity:.48},{opacity:1}],{duration:370})
+ })
  const scenes = [
    ['AUREL','Alpine residences  /  3D tour','Choose a floor plan, step into a room and watch the light change across three alpine homes.','Explore homes','aurel/','aurel','Play tour','00:14'],
    ['ORMA','Furniture  /  Interactive 3D','See the same leather sofa in two lights. Change the upholstery, swap the base and preview it in your room with AR.','Design a sofa','orma/atelier/#design/sera/1/5/1/0','orma15','Play film','00:15'],
