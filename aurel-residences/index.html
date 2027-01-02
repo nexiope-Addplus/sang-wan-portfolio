@@ -4,26 +4,28 @@
 <meta name="description" content="Choose a residence on the facade, turn the home in 3D, read its plan and step into every room. An interactive property presentation.">
 <meta property="og:type" content="website"><meta property="og:title" content="AUREL Residences"><meta property="og:description" content="Choose a residence, turn the home in 3D and step into every room."><meta property="og:url" content="https://nexiope-addplus.github.io/sang-wan-portfolio/aurel-residences/"><meta property="og:image" content="https://nexiope-addplus.github.io/sang-wan-portfolio/aurel-residences/cover.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c1a17"><link rel="icon" href="data:,">
-<link rel="preload" href="img/day.webp" as="image"><link rel="stylesheet" href="style.css"></head>
+<link rel="preload" href="img/day.webp" as="image"><link rel="stylesheet" href="style.css?v=3"></head>
 <body data-stage="hero" class="loading">
 <canvas id="gl" aria-hidden="true"></canvas><canvas id="pano" aria-label="Room view, drag to look around" hidden></canvas>
-<svg id="floors" preserveAspectRatio="none" aria-hidden="true"></svg><div id="shade"></div><div id="labels"></div><div id="marks"></div>
-<header><button id="logo" aria-label="Aurel Residences, back to the start">AUREL</button><nav aria-label="Sections"><button data-go="choose">Residences</button><button data-go="home">The plan</button><button data-go="room">Rooms</button></nav><button class="book" data-book>Book a visit</button></header>
+<div id="shade"></div><svg id="floors" preserveAspectRatio="none" aria-hidden="true"><g id="facade"></g><g id="dim"><path fill-rule="evenodd"/><rect/></g><g id="zones"></g></svg><div id="labels"></div><div id="marks"></div>
+<header><button id="logo" aria-label="Aurel Residences, back to the start">AUREL</button><div class="right"><button data-open="about">About</button><button class="book" data-book>Book a visit</button></div></header>
 <main>
 <section id="hero"><h1>Four homes,<br>one horizon.</h1><p>Limestone residences stepped into a west-facing cliff, each with its own terrace and pool.</p><button class="main" data-go="choose">Choose a residence</button></section>
 <section id="choose" inert><h2>Choose a residence</h2><p>Each floor is a single home.</p><ul id="list"></ul></section>
-<section id="home" inert aria-live="polite"><div id="sheet"><button class="back" data-go="choose">All residences</button><h2 id="hname"></h2><p id="hline"></p><dl id="facts"></dl>
-<div id="sun"><div class="row"><b>Sun in the living room</b><span id="sunval"></span></div><div id="bars" role="group" aria-label="Direct sun by month"></div><small>Average just inside the glass, west-facing at 43.7° N, behind this home's arches.</small></div>
-<div class="acts"><button class="main" id="stepin">Step inside</button><button class="line" data-book>Book a visit</button></div></div>
-<div id="view3" role="group" aria-label="Model view"><button aria-pressed="true" data-v="0">3D</button><button aria-pressed="false" data-v="1">Plan</button><button aria-pressed="false" data-v="2" hidden>Roof</button></div><p id="tip">Drag to turn. Select a room to enter.</p></section>
 <section id="room" inert><div id="photo"></div><div id="rtext"><h2 id="rname"></h2><p id="rline"></p><button class="main" id="look">Look around in 360°</button></div></section>
 <section id="inside" inert><div id="where" aria-live="polite"><b></b><small></small></div><p id="hint">Drag to look around. Select a ring on the floor to move.</p></section>
 </main>
+<aside id="card" aria-label="Residence details"><button id="back"></button>
+<div class="top"><h2 id="hname"></h2><p id="hline"></p><p class="price"><b id="hprice"></b><span id="hstat"></span></p></div>
+<div id="view3" role="group" aria-label="View"><button aria-pressed="true" data-v="1">Plan</button><button aria-pressed="false" data-v="0">3D</button><button aria-pressed="false" data-v="2" hidden>Roof</button></div>
 <nav id="rooms" aria-label="Rooms"></nav>
-<div id="light" role="group" aria-label="Time of day"><button aria-pressed="true">Afternoon</button><button aria-pressed="false">Evening</button></div>
-<footer><button data-open="about">About this work</button></footer>
+<dl id="facts"></dl>
+<details id="sun"><summary>Sun in the living room</summary><p id="sunval"></p><div id="bars" role="group" aria-label="Direct sun by month"></div><small>Average just inside the glass, west-facing at 43.7° N, behind this home's arches.</small></details></aside>
+<div id="dock"><div id="homes" role="group" aria-label="Residences"></div>
+<div id="light" role="group" aria-label="Time of day"><button aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.5v3M10 15.5v3M1.5 10h3M15.5 10h3M4 4l2.1 2.1M13.9 13.9 16 16M4 16l2.1-2.1M13.9 6.1 16 4"/></svg><span>Afternoon</span></button><button aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7Z"/></svg><span>Evening</span></button></div></div>
+
 <div id="load" role="status"><i></i><span>Opening the shutters</span></div><div id="toast" role="status"></div>
 <dialog id="visit" aria-label="Book a visit"><button class="x">Close</button><form><h2>Book a visit</h2><label>Residence<select id="vres"></select></label><label>Date<input id="date" type="date" required></label><label>Time<select id="slot"><option>10:00</option><option>12:00</option><option>15:00</option><option selected>17:30</option></select></label><button class="main">Preview the visit</button><small>Aurel is a fictional property. Nothing is sent or booked.</small></form>
 <div id="done" hidden><h2>Your visit</h2><p id="sum"></p><p>This is a preview. Nothing has been booked.</p><button id="again" class="main">Change the details</button></div></dialog>
-<dialog id="about" aria-label="About this work"><button class="x">Close</button><h2>About this work</h2><p>Designed and built by Sang Wan Seo. Aurel is a fictional property; prices and availability are examples.</p><p>The building and its rooms were modelled to real dimensions in Blender and lit with Cycles. The facade and the room photographs were finished from those renders with AI image generation. The 3D home and the 360° rooms are direct renders, shown with Three.js on WebGL 2. GSAP handles the transitions.</p><p>Materials and objects include Quixel Megascans, NVIDIA SimReady and Poly Haven.</p><a href="credits.txt" target="_blank" rel="noopener">Materials and licences</a></dialog>
-<noscript>Turn on JavaScript to see the residences.</noscript><script src="app.js" defer></script></body></html>
+<dialog id="about" aria-label="About this work"><button class="x">Close</button><h2>About this work</h2><p>Designed and built by Sang Wan Seo. Aurel is a fictional property; prices and availability are examples.</p><p>The building and its rooms were modelled to real dimensions in Blender and lit with Cycles. The facade, the plan from above and the room photographs were finished from those renders with AI image generation. The flight, the 3D home and the 360° rooms are direct renders, shown with Three.js on WebGL 2. GSAP handles the transitions.</p><p>Materials and objects include Quixel Megascans, NVIDIA SimReady and Poly Haven.</p><a href="credits.txt" target="_blank" rel="noopener">Materials and licences</a></dialog>
+<noscript>Turn on JavaScript to see the residences.</noscript><script src="app.js?v=3" defer></script></body></html>

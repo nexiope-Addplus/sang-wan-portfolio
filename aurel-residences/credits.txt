@@ -4,7 +4,7 @@ Aurel is a fictional property. Prices, availability and plans are examples.
 
 Modelling, lighting, rendering: Blender 5.2 (Cycles). Real-time view: Three.js (MIT), WebGL 2. Motion: GSAP (standard licence).
 
-AI image generation (OpenAI, via Codex): the facade photographs (day and evening) and the living, dining, bedroom, great room, main bedroom and roof terrace photographs were finished from the original 3D renders. They are not photographs of a real building.
+AI image generation (OpenAI, via Codex): the facade photographs, the four plan views from above, and the living, dining, bedroom, great room, main bedroom and roof terrace photographs (each by day and in the evening) were finished from the original 3D renders. They are not photographs of a real building. The flight between the facade and the plans, the 3D homes and the 360-degree rooms are direct renders.
 
 Quixel Megascans (Fab licence): oak herringbone floor, Ziarat marble, top-grain leather, wool. Shown only as part of rendered scenes.
 
