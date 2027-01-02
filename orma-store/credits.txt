@@ -2,7 +2,7 @@ ORMA furniture store - materials and licences
 
 ORMA is a concept store. Products, prices, cart and checkout are for demonstration. Nothing is sold, charged or shipped.
 
-Furniture design and 3D models: made for this project in Blender 5.2. Product, close-up, dimension and room images are direct Cycles renders of those models. No AI image generation was used.
+Furniture design and 3D models: made for this project in Blender 5.2. Product, close-up, dimension, 360-degree and room images are direct Cycles renders of those models. No AI image generation was used.
 
 Real-time 3D: Three.js (MIT), WebGL 2. Model compression: Draco (Apache 2.0).
 
